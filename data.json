@@ -2294,7 +2294,7 @@
   "home": "MIN",
   "order": 6,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 16,
   "winner": null,
   "kick": "2026-12-27T01:00Z"
@@ -2314,7 +2314,7 @@
   "home": "MIA",
   "order": 8,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 16,
   "winner": null,
   "kick": "2026-12-27T18:00Z"
