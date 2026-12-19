@@ -95,6 +95,7 @@ h2{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.03e
 .game[data-s="right"]{border-left-color:var(--good)}
 .game[data-s="wrong"]{border-left-color:var(--bad)}
 .ghead{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ghead .when{color:var(--ink);font-weight:600}
 .row{display:flex;gap:8px;align-items:stretch}
 .pick{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;background:none;border:2px solid var(--line);border-radius:8px;padding:7px 10px}
 .pick[aria-pressed="true"]{border-color:var(--pc);box-shadow:inset 0 0 0 1px var(--pc)}
@@ -463,6 +464,13 @@ function renderWeek(s){
   }));
 }
 
+const kickFmt = new Intl.DateTimeFormat("de-CH", {weekday:"short", day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"});
+function kickLabel(g){
+  const d = g.kick ? new Date(g.kick) : null;
+  if(!d || isNaN(d)) return g.away && g.home ? "Zeit noch offen" : "Tipp";
+  const p = {}; kickFmt.formatToParts(d).forEach(x=>{ p[x.type] = x.value; });
+  return p.weekday.replace(".", "")+" "+p.day+"."+p.month+". · "+p.hour+":"+p.minute+" Uhr";
+}
 function gameCard(g, p){
   const st = stateOf(g);
   const row = side=>{
@@ -488,7 +496,7 @@ function gameCard(g, p){
         onclick:()=>{ if(confirmId===g.id){ confirmId=null; removeGame(g.id); } else { confirmId=g.id; render(); } }}));
   }
   return el("article", {class:"game", "data-s":st},
-    el("div", {class:"ghead"}, el("span", {text:"Tipp"}), el("span", {text:"Resultat"})),
+    el("div", {class:"ghead"}, el("span", {class:"when", text:kickLabel(g)}), el("span", {text:"Resultat"})),
     row("away"), row("home"), foot);
 }
 

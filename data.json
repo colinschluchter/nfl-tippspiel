@@ -6,7 +6,8 @@
   "owner": "a",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-10T00:20Z"
  },
  "w01-a2": {
   "away": "NO",
@@ -15,7 +16,8 @@
   "owner": "a",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-a3": {
   "away": "BAL",
@@ -24,7 +26,8 @@
   "owner": "a",
   "pick": "away",
   "week": 1,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-a4": {
   "away": "NYJ",
@@ -33,7 +36,8 @@
   "owner": "a",
   "pick": "away",
   "week": 1,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-a5": {
   "away": "ATL",
@@ -42,7 +46,8 @@
   "owner": "a",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-a6": {
   "away": "GB",
@@ -51,7 +56,8 @@
   "owner": "a",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T20:25Z"
  },
  "w01-a7": {
   "away": "ARI",
@@ -60,7 +66,8 @@
   "owner": "a",
   "pick": "home",
   "week": 1,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-13T20:25Z"
  },
  "w01-a8": {
   "away": "DAL",
@@ -69,7 +76,8 @@
   "owner": "a",
   "pick": "away",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-14T00:20Z"
  },
  "w01-b1": {
   "away": "SF",
@@ -78,7 +86,8 @@
   "owner": "b",
   "pick": "home",
   "week": 1,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-11T00:35Z"
  },
  "w01-b2": {
   "away": "TB",
@@ -87,7 +96,8 @@
   "owner": "b",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-b3": {
   "away": "CLE",
@@ -96,7 +106,8 @@
   "owner": "b",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-b4": {
   "away": "BUF",
@@ -105,7 +116,8 @@
   "owner": "b",
   "pick": "away",
   "week": 1,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-b5": {
   "away": "CHI",
@@ -114,7 +126,8 @@
   "owner": "b",
   "pick": "away",
   "week": 1,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-13T17:00Z"
  },
  "w01-b6": {
   "away": "MIA",
@@ -123,7 +136,8 @@
   "owner": "b",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T20:25Z"
  },
  "w01-b7": {
   "away": "WAS",
@@ -132,7 +146,8 @@
   "owner": "b",
   "pick": "home",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-13T20:25Z"
  },
  "w01-b8": {
   "away": "DEN",
@@ -141,7 +156,8 @@
   "owner": "b",
   "pick": "away",
   "week": 1,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-15T00:15Z"
  },
  "w02-a1": {
   "away": "DET",
@@ -150,7 +166,8 @@
   "owner": "a",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-18T00:15Z"
  },
  "w02-a2": {
   "away": "GB",
@@ -159,7 +176,8 @@
   "owner": "a",
   "pick": "away",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-a3": {
   "away": "PHI",
@@ -168,7 +186,8 @@
   "owner": "a",
   "pick": "away",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-a4": {
   "away": "CLE",
@@ -177,7 +196,8 @@
   "owner": "a",
   "pick": "home",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-a5": {
   "away": "CAR",
@@ -186,7 +206,8 @@
   "owner": "a",
   "pick": "away",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-a6": {
   "away": "JAX",
@@ -195,7 +216,8 @@
   "owner": "a",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-20T20:05Z"
  },
  "w02-a7": {
   "away": "MIA",
@@ -204,7 +226,8 @@
   "owner": "a",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-20T20:25Z"
  },
  "w02-a8": {
   "away": "IND",
@@ -213,7 +236,8 @@
   "owner": "a",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-21T00:20Z"
  },
  "w02-b1": {
   "away": "CIN",
@@ -222,7 +246,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-b2": {
   "away": "NO",
@@ -231,7 +256,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-b3": {
   "away": "MIN",
@@ -240,7 +266,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-b4": {
   "away": "PIT",
@@ -249,7 +276,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-20T17:00Z"
  },
  "w02-b5": {
   "away": "LV",
@@ -258,7 +286,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T20:05Z"
  },
  "w02-b6": {
   "away": "WAS",
@@ -267,7 +296,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-20T20:25Z"
  },
  "w02-b7": {
   "away": "SEA",
@@ -276,7 +306,8 @@
   "owner": "b",
   "pick": "away",
   "week": 2,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-20T20:25Z"
  },
  "w02-b8": {
   "away": "NYG",
@@ -285,7 +316,8 @@
   "owner": "b",
   "pick": "home",
   "week": 2,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-22T00:15Z"
  },
  "w03-a1": {
   "away": "CIN",
@@ -294,7 +326,8 @@
   "owner": "a",
   "pick": "away",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-a2": {
   "away": "TEN",
@@ -303,7 +336,8 @@
   "owner": "a",
   "pick": "home",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-a3": {
   "away": "NYJ",
@@ -312,7 +346,8 @@
   "owner": "a",
   "pick": "home",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-a4": {
   "away": "KC",
@@ -321,7 +356,8 @@
   "owner": "a",
   "pick": "away",
   "week": 3,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-a5": {
   "away": "HOU",
@@ -330,7 +366,8 @@
   "owner": "a",
   "pick": "away",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-a6": {
   "away": "MIN",
@@ -339,7 +376,8 @@
   "owner": "a",
   "pick": "away",
   "week": 3,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-27T20:05Z"
  },
  "w03-a7": {
   "away": "BAL",
@@ -348,7 +386,8 @@
   "owner": "a",
   "pick": "away",
   "week": 3,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-27T20:25Z"
  },
  "w03-a8": {
   "away": "PHI",
@@ -357,7 +396,8 @@
   "owner": "a",
   "pick": "away",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-29T00:15Z"
  },
  "w03-b1": {
   "away": "ATL",
@@ -366,7 +406,8 @@
   "owner": "b",
   "pick": "home",
   "week": 3,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-25T00:15Z"
  },
  "w03-b2": {
   "away": "NE",
@@ -375,7 +416,8 @@
   "owner": "b",
   "pick": "home",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-b3": {
   "away": "SEA",
@@ -384,7 +426,8 @@
   "owner": "b",
   "pick": "away",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-b4": {
   "away": "CAR",
@@ -393,7 +436,8 @@
   "owner": "b",
   "pick": "away",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-b5": {
   "away": "LAC",
@@ -402,7 +446,8 @@
   "owner": "b",
   "pick": "home",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T17:00Z"
  },
  "w03-b6": {
   "away": "ARI",
@@ -411,7 +456,8 @@
   "owner": "b",
   "pick": "home",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-27T20:05Z"
  },
  "w03-b7": {
   "away": "LV",
@@ -420,7 +466,8 @@
   "owner": "b",
   "pick": "home",
   "week": 3,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-09-27T20:25Z"
  },
  "w03-b8": {
   "away": "LAR",
@@ -429,7 +476,8 @@
   "owner": "b",
   "pick": "away",
   "week": 3,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-09-28T00:20Z"
  },
  "w04-a1": {
   "away": "IND",
@@ -438,7 +486,8 @@
   "owner": "a",
   "pick": "away",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T13:30Z"
  },
  "w04-a2": {
   "away": "NYJ",
@@ -447,7 +496,8 @@
   "owner": "a",
   "pick": "home",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-a3": {
   "away": "JAX",
@@ -456,7 +506,8 @@
   "owner": "a",
   "pick": "away",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-a4": {
   "away": "TEN",
@@ -465,7 +516,8 @@
   "owner": "a",
   "pick": "home",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-a5": {
   "away": "GB",
@@ -474,7 +526,8 @@
   "owner": "a",
   "pick": "away",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-a6": {
   "away": "KC",
@@ -483,7 +536,8 @@
   "owner": "a",
   "pick": "away",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T20:25Z"
  },
  "w04-a7": {
   "away": "LAC",
@@ -492,7 +546,8 @@
   "owner": "a",
   "pick": "home",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-04T20:25Z"
  },
  "w04-a8": {
   "away": "ATL",
@@ -501,7 +556,8 @@
   "owner": "a",
   "pick": "home",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-06T00:15Z"
  },
  "w04-b1": {
   "away": "PIT",
@@ -510,7 +566,8 @@
   "owner": "b",
   "pick": "away",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-02T00:15Z"
  },
  "w04-b2": {
   "away": "DAL",
@@ -519,7 +576,8 @@
   "owner": "b",
   "pick": "home",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-b3": {
   "away": "NE",
@@ -528,7 +586,8 @@
   "owner": "b",
   "pick": "home",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-b4": {
   "away": "ARI",
@@ -537,7 +596,8 @@
   "owner": "b",
   "pick": "home",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-b5": {
   "away": "LAR",
@@ -546,7 +606,8 @@
   "owner": "b",
   "pick": "away",
   "week": 4,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-04T17:00Z"
  },
  "w04-b6": {
   "away": "MIA",
@@ -555,7 +616,8 @@
   "owner": "b",
   "pick": "home",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-04T20:05Z"
  },
  "w04-b7": {
   "away": "DEN",
@@ -564,7 +626,8 @@
   "owner": "b",
   "pick": "home",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-04T20:25Z"
  },
  "w04-b8": {
   "away": "DET",
@@ -573,7 +636,8 @@
   "owner": "b",
   "pick": "away",
   "week": 4,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-05T00:20Z"
  },
  "w05-a1": {
   "away": "TB",
@@ -582,7 +646,8 @@
   "owner": "a",
   "pick": "home",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-09T00:15Z"
  },
  "w05-a2": {
   "away": "NYG",
@@ -591,7 +656,8 @@
   "owner": "a",
   "pick": "home",
   "week": 5,
-  "winner": "tie"
+  "winner": "tie",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-a3": {
   "away": "IND",
@@ -600,7 +666,8 @@
   "owner": "a",
   "pick": "home",
   "week": 5,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-a4": {
   "away": "MIN",
@@ -609,7 +676,8 @@
   "owner": "a",
   "pick": "away",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-a5": {
   "away": "CIN",
@@ -618,7 +686,8 @@
   "owner": "a",
   "pick": "away",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-a6": {
   "away": "DEN",
@@ -627,7 +696,8 @@
   "owner": "a",
   "pick": "home",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-11T20:05Z"
  },
  "w05-a7": {
   "away": "SF",
@@ -636,7 +706,8 @@
   "owner": "a",
   "pick": "home",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-11T20:25Z"
  },
  "w05-a8": {
   "away": "BUF",
@@ -645,7 +716,8 @@
   "owner": "a",
   "pick": "away",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-13T00:15Z"
  },
  "w05-b1": {
   "away": "PHI",
@@ -654,7 +726,8 @@
   "owner": "b",
   "pick": "home",
   "week": 5,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-11T13:30Z"
  },
  "w05-b2": {
   "away": "CLE",
@@ -663,7 +736,8 @@
   "owner": "b",
   "pick": "away",
   "week": 5,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-b3": {
   "away": "HOU",
@@ -672,7 +746,8 @@
   "owner": "b",
   "pick": "away",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-b4": {
   "away": "LV",
@@ -681,7 +756,8 @@
   "owner": "b",
   "pick": "away",
   "week": 5,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-b5": {
   "away": "CHI",
@@ -690,7 +766,8 @@
   "owner": "b",
   "pick": "away",
   "week": 5,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-11T17:00Z"
  },
  "w05-b6": {
   "away": "DET",
@@ -699,7 +776,8 @@
   "owner": "b",
   "pick": "away",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-11T20:25Z"
  },
  "w05-b7": {
   "away": "BAL",
@@ -708,7 +786,8 @@
   "owner": "b",
   "pick": "away",
   "week": 5,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-12T00:20Z"
  },
  "w06-a1": {
   "away": "SEA",
@@ -717,7 +796,8 @@
   "owner": "a",
   "pick": "away",
   "week": 6,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-16T00:15Z"
  },
  "w06-a2": {
   "away": "TEN",
@@ -726,7 +806,8 @@
   "owner": "a",
   "pick": "away",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-a3": {
   "away": "PIT",
@@ -735,7 +816,8 @@
   "owner": "a",
   "pick": "home",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-a4": {
   "away": "NO",
@@ -744,7 +826,8 @@
   "owner": "a",
   "pick": "home",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-a5": {
   "away": "NYJ",
@@ -753,7 +836,8 @@
   "owner": "a",
   "pick": "home",
   "week": 6,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-a6": {
   "away": "LAC",
@@ -762,7 +846,8 @@
   "owner": "a",
   "pick": "home",
   "week": 6,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-18T20:25Z"
  },
  "w06-a7": {
   "away": "DAL",
@@ -771,7 +856,8 @@
   "owner": "a",
   "pick": "home",
   "week": 6,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-19T00:20Z"
  },
  "w06-b1": {
   "away": "HOU",
@@ -780,7 +866,8 @@
   "owner": "b",
   "pick": "home",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T13:30Z"
  },
  "w06-b2": {
   "away": "CAR",
@@ -789,7 +876,8 @@
   "owner": "b",
   "pick": "away",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-b3": {
   "away": "BAL",
@@ -798,7 +886,8 @@
   "owner": "b",
   "pick": "away",
   "week": 6,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-b4": {
   "away": "CHI",
@@ -807,7 +896,8 @@
   "owner": "b",
   "pick": "home",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T17:00Z"
  },
  "w06-b5": {
   "away": "ARI",
@@ -816,7 +906,8 @@
   "owner": "b",
   "pick": "home",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T20:05Z"
  },
  "w06-b6": {
   "away": "BUF",
@@ -825,7 +916,8 @@
   "owner": "b",
   "pick": "away",
   "week": 6,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-18T20:25Z"
  },
  "w06-b7": {
   "away": "WAS",
@@ -834,7 +926,8 @@
   "owner": "b",
   "pick": "home",
   "week": 6,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-20T00:15Z"
  },
  "w07-a1": {
   "away": "PIT",
@@ -843,7 +936,8 @@
   "owner": "a",
   "pick": "home",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T13:30Z"
  },
  "w07-a2": {
   "away": "MIA",
@@ -852,7 +946,8 @@
   "owner": "a",
   "pick": "away",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-a3": {
   "away": "CIN",
@@ -861,7 +956,8 @@
   "owner": "a",
   "pick": "away",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-a4": {
   "away": "IND",
@@ -870,7 +966,8 @@
   "owner": "a",
   "pick": "home",
   "week": 7,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-a5": {
   "away": "DEN",
@@ -879,7 +976,8 @@
   "owner": "a",
   "pick": "away",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T20:05Z"
  },
  "w07-a6": {
   "away": "LAR",
@@ -888,7 +986,8 @@
   "owner": "a",
   "pick": "away",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T20:25Z"
  },
  "w07-a7": {
   "away": "DAL",
@@ -897,7 +996,8 @@
   "owner": "a",
   "pick": "away",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-27T00:15Z"
  },
  "w07-b1": {
   "away": "NE",
@@ -906,7 +1006,8 @@
   "owner": "b",
   "pick": "home",
   "week": 7,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-23T00:15Z"
  },
  "w07-b2": {
   "away": "TB",
@@ -915,7 +1016,8 @@
   "owner": "b",
   "pick": "home",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-b3": {
   "away": "NYG",
@@ -924,7 +1026,8 @@
   "owner": "b",
   "pick": "home",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-b4": {
   "away": "CLE",
@@ -933,7 +1036,8 @@
   "owner": "b",
   "pick": "away",
   "week": 7,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-b5": {
   "away": "SF",
@@ -942,7 +1046,8 @@
   "owner": "b",
   "pick": "away",
   "week": 7,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-25T17:00Z"
  },
  "w07-b6": {
   "away": "GB",
@@ -951,7 +1056,8 @@
   "owner": "b",
   "pick": "home",
   "week": 7,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-25T20:25Z"
  },
  "w07-b7": {
   "away": "KC",
@@ -960,7 +1066,8 @@
   "owner": "b",
   "pick": "away",
   "week": 7,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-26T00:20Z"
  },
  "w08-a1": {
   "away": "CAR",
@@ -969,7 +1076,8 @@
   "owner": "a",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-10-30T00:15Z"
  },
  "w08-a2": {
   "away": "IND",
@@ -978,7 +1086,8 @@
   "owner": "a",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-a3": {
   "away": "ATL",
@@ -987,7 +1096,8 @@
   "owner": "a",
   "pick": "away",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-a4": {
   "away": "MIN",
@@ -996,7 +1106,8 @@
   "owner": "a",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-a5": {
   "away": "TEN",
@@ -1005,7 +1116,8 @@
   "owner": "a",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-a6": {
   "away": "NE",
@@ -1014,7 +1126,8 @@
   "owner": "a",
   "pick": "away",
   "week": 8,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-01T21:25Z"
  },
  "w08-a7": {
   "away": "PHI",
@@ -1023,7 +1136,8 @@
   "owner": "a",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-02T01:20Z"
  },
  "w08-b1": {
   "away": "ARI",
@@ -1032,7 +1146,8 @@
   "owner": "b",
   "pick": "home",
   "week": 8,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-b2": {
   "away": "CLE",
@@ -1041,7 +1156,8 @@
   "owner": "b",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-b3": {
   "away": "BAL",
@@ -1050,7 +1166,8 @@
   "owner": "b",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-b4": {
   "away": "LV",
@@ -1059,7 +1176,8 @@
   "owner": "b",
   "pick": "away",
   "week": 8,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-01T18:00Z"
  },
  "w08-b5": {
   "away": "LAC",
@@ -1068,7 +1186,8 @@
   "owner": "b",
   "pick": "home",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T21:05Z"
  },
  "w08-b6": {
   "away": "KC",
@@ -1077,7 +1196,8 @@
   "owner": "b",
   "pick": "away",
   "week": 8,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-01T21:25Z"
  },
  "w08-b7": {
   "away": "CHI",
@@ -1086,7 +1206,8 @@
   "owner": "b",
   "pick": "home",
   "week": 8,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-03T01:15Z"
  },
  "w09-a1": {
   "away": "JAX",
@@ -1095,7 +1216,8 @@
   "owner": "a",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-06T01:15Z"
  },
  "w09-a2": {
   "away": "CLE",
@@ -1104,7 +1226,8 @@
   "owner": "a",
   "pick": "away",
   "week": 9,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-a3": {
   "away": "DEN",
@@ -1113,7 +1236,8 @@
   "owner": "a",
   "pick": "home",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-a4": {
   "away": "NYG",
@@ -1122,7 +1246,8 @@
   "owner": "a",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-a5": {
   "away": "DET",
@@ -1131,7 +1256,8 @@
   "owner": "a",
   "pick": "home",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-a6": {
   "away": "ARI",
@@ -1140,7 +1266,8 @@
   "owner": "a",
   "pick": "home",
   "week": 9,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-08T21:25Z"
  },
  "w09-a7": {
   "away": "GB",
@@ -1149,7 +1276,8 @@
   "owner": "a",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T21:25Z"
  },
  "w09-a8": {
   "away": "BUF",
@@ -1158,7 +1286,8 @@
   "owner": "a",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-10T01:15Z"
  },
  "w09-b1": {
   "away": "CIN",
@@ -1167,7 +1296,8 @@
   "owner": "b",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T14:30Z"
  },
  "w09-b2": {
   "away": "NYJ",
@@ -1176,7 +1306,8 @@
   "owner": "b",
   "pick": "home",
   "week": 9,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-b3": {
   "away": "DAL",
@@ -1185,7 +1316,8 @@
   "owner": "b",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-b4": {
   "away": "LAR",
@@ -1194,7 +1326,8 @@
   "owner": "b",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T18:00Z"
  },
  "w09-b5": {
   "away": "HOU",
@@ -1203,7 +1336,8 @@
   "owner": "b",
   "pick": "away",
   "week": 9,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-08T21:05Z"
  },
  "w09-b6": {
   "away": "LV",
@@ -1212,7 +1346,8 @@
   "owner": "b",
   "pick": "home",
   "week": 9,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-08T21:25Z"
  },
  "w09-b7": {
   "away": "TB",
@@ -1221,7 +1356,8 @@
   "owner": "b",
   "pick": "home",
   "week": 9,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-09T01:20Z"
  },
  "w10-a1": {
   "away": "WAS",
@@ -1230,7 +1366,8 @@
   "owner": "a",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-13T01:15Z"
  },
  "w10-a2": {
   "away": "CAR",
@@ -1239,7 +1376,8 @@
   "owner": "a",
   "pick": "home",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-a3": {
   "away": "HOU",
@@ -1248,7 +1386,8 @@
   "owner": "a",
   "pick": "away",
   "week": 10,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-a4": {
   "away": "JAX",
@@ -1257,7 +1396,8 @@
   "owner": "a",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-a5": {
   "away": "KC",
@@ -1266,7 +1406,8 @@
   "owner": "a",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-a6": {
   "away": "SEA",
@@ -1275,7 +1416,8 @@
   "owner": "a",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T21:05Z"
  },
  "w10-a7": {
   "away": "PIT",
@@ -1284,7 +1426,8 @@
   "owner": "a",
   "pick": "home",
   "week": 10,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-16T01:20Z"
  },
  "w10-b1": {
   "away": "NE",
@@ -1293,7 +1436,8 @@
   "owner": "b",
   "pick": "home",
   "week": 10,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-15T14:30Z"
  },
  "w10-b2": {
   "away": "MIA",
@@ -1302,7 +1446,8 @@
   "owner": "b",
   "pick": "away",
   "week": 10,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-b3": {
   "away": "MIN",
@@ -1311,7 +1456,8 @@
   "owner": "b",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-b4": {
   "away": "BUF",
@@ -1320,7 +1466,8 @@
   "owner": "b",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T18:00Z"
  },
  "w10-b5": {
   "away": "LAR",
@@ -1329,7 +1476,8 @@
   "owner": "b",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T21:05Z"
  },
  "w10-b6": {
   "away": "SF",
@@ -1338,7 +1486,8 @@
   "owner": "b",
   "pick": "away",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-15T21:25Z"
  },
  "w10-b7": {
   "away": "LAC",
@@ -1347,7 +1496,8 @@
   "owner": "b",
   "pick": "home",
   "week": 10,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-17T01:15Z"
  },
  "w11-a1": {
   "away": "NO",
@@ -1356,7 +1506,8 @@
   "owner": "a",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-a2": {
   "away": "BAL",
@@ -1365,7 +1516,8 @@
   "owner": "a",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-a3": {
   "away": "TEN",
@@ -1374,7 +1526,8 @@
   "owner": "a",
   "pick": "away",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-a4": {
   "away": "PIT",
@@ -1383,7 +1536,8 @@
   "owner": "a",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-a5": {
   "away": "LV",
@@ -1392,7 +1546,8 @@
   "owner": "a",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T21:25Z"
  },
  "w11-a6": {
   "away": "MIN",
@@ -1401,7 +1556,8 @@
   "owner": "a",
   "pick": "away",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-23T01:20Z"
  },
  "w11-b1": {
   "away": "IND",
@@ -1410,7 +1566,8 @@
   "owner": "b",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-20T01:15Z"
  },
  "w11-b2": {
   "away": "TB",
@@ -1419,7 +1576,8 @@
   "owner": "b",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-b3": {
   "away": "MIA",
@@ -1428,7 +1586,8 @@
   "owner": "b",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-b4": {
   "away": "ARI",
@@ -1437,7 +1596,8 @@
   "owner": "b",
   "pick": "home",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T18:00Z"
  },
  "w11-b5": {
   "away": "NYJ",
@@ -1446,7 +1606,8 @@
   "owner": "b",
   "pick": "home",
   "week": 11,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-22T21:05Z"
  },
  "w11-b6": {
   "away": "JAX",
@@ -1455,7 +1616,8 @@
   "owner": "b",
   "pick": "away",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-22T21:25Z"
  },
  "w11-b7": {
   "away": "CIN",
@@ -1464,7 +1626,8 @@
   "owner": "b",
   "pick": "away",
   "week": 11,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-24T01:15Z"
  },
  "w12-a1": {
   "away": "CHI",
@@ -1473,7 +1636,8 @@
   "owner": "a",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-26T18:00Z"
  },
  "w12-a2": {
   "away": "KC",
@@ -1482,7 +1646,8 @@
   "owner": "a",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-27T01:20Z"
  },
  "w12-a3": {
   "away": "ATL",
@@ -1491,7 +1656,8 @@
   "owner": "a",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-29T18:00Z"
  },
  "w12-a4": {
   "away": "TEN",
@@ -1500,7 +1666,8 @@
   "owner": "a",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-29T18:00Z"
  },
  "w12-a5": {
   "away": "NO",
@@ -1509,7 +1676,8 @@
   "owner": "a",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-29T18:00Z"
  },
  "w12-a6": {
   "away": "NE",
@@ -1518,7 +1686,8 @@
   "owner": "a",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-29T21:05Z"
  },
  "w12-a7": {
   "away": "SEA",
@@ -1527,7 +1696,8 @@
   "owner": "a",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-29T21:25Z"
  },
  "w12-a8": {
   "away": "CAR",
@@ -1536,7 +1706,8 @@
   "owner": "a",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-01T01:15Z"
  },
  "w12-b1": {
   "away": "GB",
@@ -1545,7 +1716,8 @@
   "owner": "b",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-26T01:00Z"
  },
  "w12-b2": {
   "away": "PHI",
@@ -1554,7 +1726,8 @@
   "owner": "b",
   "pick": "home",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-26T21:30Z"
  },
  "w12-b3": {
   "away": "DEN",
@@ -1563,7 +1736,8 @@
   "owner": "b",
   "pick": "away",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-27T20:00Z"
  },
  "w12-b4": {
   "away": "BAL",
@@ -1572,7 +1746,8 @@
   "owner": "b",
   "pick": "home",
   "week": 12,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-11-29T18:00Z"
  },
  "w12-b5": {
   "away": "NYJ",
@@ -1581,7 +1756,8 @@
   "owner": "b",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-29T18:00Z"
  },
  "w12-b6": {
   "away": "NYG",
@@ -1590,7 +1766,8 @@
   "owner": "b",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-29T18:00Z"
  },
  "w12-b7": {
   "away": "WAS",
@@ -1599,7 +1776,8 @@
   "owner": "b",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-29T21:25Z"
  },
  "w12-b8": {
   "away": "LV",
@@ -1608,7 +1786,8 @@
   "owner": "b",
   "pick": "away",
   "week": 12,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-11-30T01:20Z"
  },
  "w13-01": {
   "away": "KC",
@@ -1617,7 +1796,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-04T01:15Z"
  },
  "w13-02": {
   "away": "DET",
@@ -1626,7 +1806,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-03": {
   "away": "JAX",
@@ -1635,7 +1816,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-04": {
   "away": "CIN",
@@ -1644,7 +1826,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-05": {
   "away": "WAS",
@@ -1653,7 +1836,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-06": {
   "away": "GB",
@@ -1662,7 +1846,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-07": {
   "away": "SF",
@@ -1671,7 +1856,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-08": {
   "away": "LAC",
@@ -1680,7 +1866,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T18:00Z"
  },
  "w13-09": {
   "away": "MIA",
@@ -1689,7 +1876,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T21:05Z"
  },
  "w13-10": {
   "away": "PHI",
@@ -1698,7 +1886,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T21:05Z"
  },
  "w13-11": {
   "away": "CAR",
@@ -1707,7 +1896,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T21:25Z"
  },
  "w13-12": {
   "away": "BUF",
@@ -1716,7 +1906,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-06T21:25Z"
  },
  "w13-13": {
   "away": "HOU",
@@ -1725,7 +1916,8 @@
   "owner": "a",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-07T01:20Z"
  },
  "w13-14": {
   "away": "DAL",
@@ -1734,7 +1926,8 @@
   "owner": "b",
   "pick": null,
   "week": 13,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-08T01:15Z"
  },
  "w14-01": {
   "away": "MIN",
@@ -1743,7 +1936,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-11T01:15Z"
  },
  "w14-02": {
   "away": "KC",
@@ -1752,7 +1946,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-03": {
   "away": "ATL",
@@ -1761,7 +1956,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-04": {
   "away": "TEN",
@@ -1770,7 +1966,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-05": {
   "away": "CHI",
@@ -1779,7 +1976,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-06": {
   "away": "DEN",
@@ -1788,7 +1986,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-07": {
   "away": "IND",
@@ -1797,7 +1996,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-08": {
   "away": "HOU",
@@ -1806,7 +2006,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-09": {
   "away": "NO",
@@ -1815,7 +2016,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-10": {
   "away": "TB",
@@ -1824,7 +2026,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-13T18:00Z"
  },
  "w14-11": {
   "away": "LAC",
@@ -1833,7 +2036,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-13T21:05Z"
  },
  "w14-12": {
   "away": "LAR",
@@ -1842,7 +2046,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T21:25Z"
  },
  "w14-13": {
   "away": "NYG",
@@ -1851,7 +2056,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-13T21:25Z"
  },
  "w14-14": {
   "away": "BUF",
@@ -1860,7 +2066,8 @@
   "owner": "b",
   "pick": null,
   "week": 14,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-14T01:20Z"
  },
  "w14-15": {
   "away": "PIT",
@@ -1869,7 +2076,8 @@
   "owner": "a",
   "pick": null,
   "week": 14,
-  "winner": "home"
+  "winner": "home",
+  "kick": "2026-12-15T01:15Z"
  },
  "w15-01": {
   "away": "SF",
@@ -1878,7 +2086,8 @@
   "owner": "a",
   "pick": "away",
   "week": 15,
-  "winner": "away"
+  "winner": "away",
+  "kick": "2026-12-18T01:15Z"
  },
  "w15-02": {
   "away": "SEA",
@@ -1887,7 +2096,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-19T22:00Z"
  },
  "w15-03": {
   "away": "CHI",
@@ -1896,7 +2106,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T01:20Z"
  },
  "w15-04": {
   "away": "CIN",
@@ -1905,7 +2116,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-05": {
   "away": "MIA",
@@ -1914,7 +2126,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-06": {
   "away": "JAX",
@@ -1923,7 +2136,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-07": {
   "away": "CLE",
@@ -1932,7 +2146,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-08": {
   "away": "IND",
@@ -1941,7 +2156,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-09": {
   "away": "BAL",
@@ -1950,7 +2166,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-10": {
   "away": "NO",
@@ -1959,7 +2176,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-11": {
   "away": "ATL",
@@ -1968,7 +2186,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T18:00Z"
  },
  "w15-12": {
   "away": "NYJ",
@@ -1977,7 +2196,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T21:05Z"
  },
  "w15-13": {
   "away": "DEN",
@@ -1986,7 +2206,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T21:25Z"
  },
  "w15-14": {
   "away": "DAL",
@@ -1995,7 +2216,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-20T21:25Z"
  },
  "w15-15": {
   "away": "DET",
@@ -2004,7 +2226,8 @@
   "owner": "a",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-21T01:20Z"
  },
  "w15-16": {
   "away": "NE",
@@ -2013,7 +2236,8 @@
   "owner": "b",
   "pick": null,
   "week": 15,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-22T01:15Z"
  },
  "w16-01": {
   "away": "HOU",
@@ -2022,7 +2246,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-25T01:15Z"
  },
  "w16-02": {
   "away": "GB",
@@ -2031,7 +2256,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-25T18:00Z"
  },
  "w16-03": {
   "away": "BUF",
@@ -2040,7 +2266,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-25T21:30Z"
  },
  "w16-04": {
   "away": "LAR",
@@ -2049,7 +2276,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-26T01:15Z"
  },
  "w16-05": {
   "away": "CIN",
@@ -2058,7 +2286,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-26T21:30Z"
  },
  "w16-06": {
   "away": "WAS",
@@ -2067,7 +2296,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T01:00Z"
  },
  "w16-07": {
   "away": "TB",
@@ -2076,7 +2306,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T18:00Z"
  },
  "w16-08": {
   "away": "LAC",
@@ -2085,7 +2316,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T18:00Z"
  },
  "w16-09": {
   "away": "ARI",
@@ -2094,7 +2326,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T18:00Z"
  },
  "w16-10": {
   "away": "NE",
@@ -2103,7 +2336,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T18:00Z"
  },
  "w16-11": {
   "away": "CAR",
@@ -2112,7 +2346,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T18:00Z"
  },
  "w16-12": {
   "away": "CLE",
@@ -2121,7 +2356,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T18:00Z"
  },
  "w16-13": {
   "away": "TEN",
@@ -2130,7 +2366,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T21:05Z"
  },
  "w16-14": {
   "away": "SF",
@@ -2139,7 +2376,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-27T21:25Z"
  },
  "w16-15": {
   "away": "JAX",
@@ -2148,7 +2386,8 @@
   "owner": "a",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-28T01:20Z"
  },
  "w16-16": {
   "away": "NYG",
@@ -2157,7 +2396,8 @@
   "owner": "b",
   "pick": null,
   "week": 16,
-  "winner": null
+  "winner": null,
+  "kick": "2026-12-29T01:15Z"
  },
  "w17-01": {
   "away": "BAL",
@@ -2166,7 +2406,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-01T01:15Z"
  },
  "w17-02": {
   "away": "NO",
@@ -2175,7 +2416,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-03": {
   "away": "IND",
@@ -2184,7 +2426,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-04": {
   "away": "NYG",
@@ -2193,7 +2436,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-05": {
   "away": "PIT",
@@ -2202,7 +2446,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-06": {
   "away": "BUF",
@@ -2211,7 +2456,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-07": {
   "away": "MIN",
@@ -2220,7 +2466,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-08": {
   "away": "SEA",
@@ -2229,7 +2476,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00Z"
  },
  "w17-09": {
   "away": "LV",
@@ -2238,7 +2486,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T21:05Z"
  },
  "w17-10": {
   "away": "DET",
@@ -2247,7 +2496,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T21:25Z"
  },
  "w17-11": {
   "away": "PHI",
@@ -2256,7 +2506,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-04T01:20Z"
  },
  "w17-12": {
   "away": "HOU",
@@ -2265,7 +2516,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-05T01:15Z"
  },
  "w17-13": {
   "away": "DEN",
