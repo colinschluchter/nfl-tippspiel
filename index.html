@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL Tippspiel</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: grüner Spielfeld-Streifen als Kopf (einziges lautes Element), darunter ruhige Tippzettel in zwei Spalten. */
+:root{
+  --bg:#f2f5f0; --surface:#ffffff; --ink:#14201a; --muted:#5a6a61; --line:#d3dbd3;
+  --turf:#1b573c; --turf-ink:#ffffff; --flag:#f4c70f;
+  --a:#2457c5; --b:#bf2f76; --good:#17854a; --bad:#c5392b;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Barlow","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0e1813; --surface:#16231c; --ink:#e8efe9; --muted:#9aab9f; --line:#2a3b32;
+    --turf:#14412d; --turf-ink:#ffffff; --flag:#f6d033;
+    --a:#7ea8ff; --b:#f27db3; --good:#4dc681; --bad:#f17b6e;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0e1813; --surface:#16231c; --ink:#e8efe9; --muted:#9aab9f; --line:#2a3b32;
+  --turf:#14412d; --turf-ink:#ffffff; --flag:#f6d033;
+  --a:#7ea8ff; --b:#f27db3; --good:#4dc681; --bad:#f17b6e;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.num{font-variant-numeric:tabular-nums}
+
+/* Kopf */
+.field{background:var(--turf);color:var(--turf-ink);
+  background-image:repeating-linear-gradient(90deg,transparent 0 59px,rgba(255,255,255,.13) 59px 61px);}
+.field .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-top:22px;padding-bottom:18px}
+h1{font-family:var(--display);font-weight:700;font-size:44px;line-height:.95;letter-spacing:.01em;text-transform:uppercase;margin:0}
+.season{font-family:var(--display);font-weight:500;font-size:18px;letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin:0 0 4px}
+.pot{text-align:right}
+.pot-label{font-family:var(--display);font-size:15px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.pot-value{font-family:var(--display);font-weight:700;font-size:40px;line-height:1;color:var(--flag)}
+.tabs{background:var(--surface);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;align-items:center}
+.tab{font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--muted);padding:12px 14px 10px;border-bottom:3px solid transparent}
+.tab[aria-current="page"]{color:var(--ink);border-bottom-color:var(--turf)}
+.status{margin-left:auto;font-size:14px;color:var(--muted);text-align:right}
+
+main{padding:20px 0 48px;display:flex;flex-direction:column;gap:20px}
+.notice{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--flag);padding:10px 14px;border-radius:6px;font-size:15px}
+.notice.err{border-left-color:var(--bad)}
+
+/* Wochenwahl */
+.weeks{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin}
+.wk{flex:none;min-width:42px;height:42px;padding:0 10px;border:1px solid var(--line);background:var(--surface);border-radius:8px;
+  font-family:var(--display);font-weight:600;font-size:19px;color:var(--muted);position:relative}
+.wk.has{color:var(--ink)}
+.wk.has::after{content:"";position:absolute;left:50%;bottom:4px;width:14px;height:3px;margin-left:-7px;border-radius:2px;background:var(--turf)}
+.wk.has.open::after{background:var(--flag)}
+.wk[aria-current="true"]{background:var(--turf);border-color:var(--turf);color:var(--turf-ink)}
+.wk[aria-current="true"]::after{background:var(--turf-ink)}
+
+.weekhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+h2{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.03em;text-transform:uppercase;margin:0;text-wrap:balance}
+.ghost{background:none;border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:15px;font-weight:500}
+.ghost[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.solid{background:var(--turf);color:var(--turf-ink);border:0;border-radius:8px;padding:9px 16px;font-weight:600}
+.danger{color:var(--bad);border-color:var(--bad)}
+
+/* Abrechnung */
+.settle{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.settle > div{background:var(--surface);padding:12px 14px}
+.k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.v{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.1}
+.sub{font-size:14px;color:var(--muted)}
+
+/* Spalten */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.colhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:4px solid var(--pc);padding-bottom:6px}
+.col[data-p="a"],.pa{--pc:var(--a)} .col[data-p="b"],.pb{--pc:var(--b)}
+.pname{font-family:var(--display);font-weight:700;font-size:28px;text-transform:uppercase;letter-spacing:.03em;line-height:1}
+.pscore{font-family:var(--display);font-weight:700;font-size:38px;line-height:.9;color:var(--pc)}
+.empty{border:1px dashed var(--line);border-radius:10px;padding:18px 14px;color:var(--muted);font-size:15px}
+
+.game{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.game[data-s="right"]{border-left-color:var(--good)}
+.game[data-s="wrong"]{border-left-color:var(--bad)}
+.ghead{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.row{display:flex;gap:8px;align-items:stretch}
+.pick{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;background:none;border:2px solid var(--line);border-radius:8px;padding:7px 10px}
+.pick[aria-pressed="true"]{border-color:var(--pc);box-shadow:inset 0 0 0 1px var(--pc)}
+.chip{flex:none;width:46px;text-align:center;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.03em;padding:3px 0;border-radius:5px;border:1px solid rgba(128,128,128,.45)}
+.tname{font-weight:600;overflow-wrap:anywhere}
+.at{color:var(--muted);font-weight:400;font-size:13px}
+.tag{margin-left:auto;flex:none;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--pc)}
+.win{flex:none;width:64px;border:2px solid var(--line);border-radius:8px;background:none;font-size:13px;font-weight:600;color:var(--muted)}
+.win[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.gfoot{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.pill{font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;border:1px solid var(--line);color:var(--muted)}
+.pill.right{background:var(--good);border-color:var(--good);color:#fff}
+.pill.wrong{background:var(--bad);border-color:var(--bad);color:#fff}
+:root[data-theme="dark"] .pill.right,:root[data-theme="dark"] .pill.wrong{color:#0e1813}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pill.right,:root:not([data-theme="light"]) .pill.wrong{color:#0e1813}}
+.gfoot .ghost{font-size:13px;padding:3px 9px;margin-left:0}
+.gfoot .sp{flex:1}
+
+/* Spiel hinzufügen */
+.add{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.add label{display:flex;flex-direction:column;gap:4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);flex:1 1 170px;min-width:0}
+.add select,.add input{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:16px;text-transform:none;letter-spacing:0;color:var(--ink);width:100%}
+[hidden]{display:none !important}
+
+/* Saison */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;border-top:4px solid var(--pc,var(--flag))}
+.tile .v{font-size:40px}
+.tile .v.pc{color:var(--pc)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+h3{font-family:var(--display);font-weight:600;font-size:21px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 10px}
+.chart svg{display:block;width:100%;height:auto}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--bg)}
+tfoot td{font-weight:600;border-bottom:0;border-top:2px solid var(--ink)}
+.pos{color:var(--good);font-weight:600}.neg{color:var(--bad);font-weight:600}
+.rules{font-size:14px;color:var(--muted);max-width:65ch}
+
+@media (max-width:720px){
+  .cols{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr}
+  h1{font-size:36px}.pot-value{font-size:32px}
+  .settle{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="field">
+  <div class="wrap">
+    <div>
+      <p class="season">Saison 2026</p>
+      <h1>NFL Tippspiel</h1>
+    </div>
+    <div class="pot">
+      <div class="pot-label">In der Kasse</div>
+      <div class="pot-value num" id="pot">CHF 0</div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Ansicht">
+  <div class="wrap">
+    <a class="tab" href="#woche" id="tab-woche">Woche</a>
+    <a class="tab" href="#saison" id="tab-saison">Saison</a>
+    <span class="status" id="status" role="status">Lade Daten …</span>
+    <button class="ghost" id="key-btn" type="button" style="font-size:13px;padding:4px 9px">Schlüssel</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="notice" id="notice" hidden></div>
+  <form class="add" id="key-form" hidden>
+    <label>Zugangsschlüssel<input type="password" id="key-input" autocomplete="off"></label>
+    <button class="solid" type="submit">Schlüssel speichern</button>
+    <p class="sub" style="flex-basis:100%;margin:0">Einmal pro Gerät nötig, damit deine Tipps gespeichert werden. Ohne Schlüssel kannst du nur lesen.</p>
+  </form>
+
+  <section id="view-woche" aria-labelledby="week-title">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="weeks" id="weeks" role="group" aria-label="Woche wählen"></div>
+      <div class="weekhead">
+        <h2 id="week-title">Woche</h2>
+        <button class="ghost" id="edit-toggle" aria-pressed="false">Spiele verwalten</button>
+      </div>
+      <div class="settle" id="settle"></div>
+      <form class="add" id="add-form" hidden>
+        <label>Auswärts<select id="add-away"></select></label>
+        <label>Heim<select id="add-home"></select></label>
+        <label>Wer tippt<select id="add-owner"></select></label>
+        <button class="solid" type="submit">Spiel hinzufügen</button>
+      </form>
+      <div class="cols" id="cols"></div>
+    </div>
+  </section>
+
+  <section id="view-saison" hidden>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <h2>Saisonverlauf</h2>
+      <div class="tiles" id="tiles"></div>
+      <div class="panel chart"><h3>Punktestand nach Woche</h3><div id="chart"></div></div>
+      <div class="panel"><h3>Alle Wochen</h3><div class="tablewrap" id="table"></div></div>
+    </div>
+  </section>
+
+  <p class="rules">Richtiger Tipp +1, falscher Tipp −1, auch bei Unentschieden. Abgerechnet wird pro Woche: Wer im Minus steht, zahlt den Betrag selbst in die Kasse. Wer im Plus steht, lässt die andere Person zahlen.</p>
+</main>
+
+<script>
+"use strict";
+/* ---------- Stammdaten ---------- */
+const PLAYERS = [{id:"a", name:"Larissa"}, {id:"b", name:"Colin"}]; // a = linke Seite bei Google, b = rechte Seite
+const TEAMS = {
+  ARI:["Arizona","Cardinals","#97233F","#fff"], ATL:["Atlanta","Falcons","#A71930","#fff"],
+  BAL:["Baltimore","Ravens","#241773","#fff"], BUF:["Buffalo","Bills","#00338D","#fff"],
+  CAR:["Carolina","Panthers","#0085CA","#fff"], CHI:["Chicago","Bears","#0B162A","#E64100"],
+  CIN:["Cincinnati","Bengals","#FB4F14","#000"], CLE:["Cleveland","Browns","#311D00","#FF3C00"],
+  DAL:["Dallas","Cowboys","#003594","#fff"], DEN:["Denver","Broncos","#FB4F14","#002244"],
+  DET:["Detroit","Lions","#0076B6","#fff"], GB:["Green Bay","Packers","#203731","#FFB612"],
+  HOU:["Houston","Texans","#03202F","#fff"], IND:["Indianapolis","Colts","#002C5F","#fff"],
+  JAX:["Jacksonville","Jaguars","#006778","#fff"], KC:["Kansas City","Chiefs","#E31837","#fff"],
+  LV:["Las Vegas","Raiders","#111111","#C4C9CC"], LAC:["Los Angeles","Chargers","#0080C6","#FFC20E"],
+  LAR:["Los Angeles","Rams","#003594","#FFD100"], MIA:["Miami","Dolphins","#008E97","#fff"],
+  MIN:["Minnesota","Vikings","#4F2683","#FFC62F"], NE:["New England","Patriots","#002244","#fff"],
+  NO:["New Orleans","Saints","#101820","#D3BC8D"], NYG:["New York","Giants","#0B2265","#fff"],
+  NYJ:["New York","Jets","#125740","#fff"], PHI:["Philadelphia","Eagles","#004C54","#fff"],
+  PIT:["Pittsburgh","Steelers","#101820","#FFB612"], SF:["San Francisco","49ers","#AA0000","#E6CFA0"],
+  SEA:["Seattle","Seahawks","#002244","#69BE28"], TB:["Tampa Bay","Buccaneers","#D50A0A","#fff"],
+  TEN:["Tennessee","Titans","#0C2340","#4B92DB"], WAS:["Washington","Commanders","#5A1414","#FFB612"]
+};
+const WEEKS = 22;
+const weekLong  = w => w<=18 ? "Woche "+w : ["Wild Card","Divisional Round","Conference Championships","Super Bowl"][w-19];
+const weekShort = w => w<=18 ? String(w) : ["WC","DIV","CONF","SB"][w-19];
+
+/* ---------- Zustand ---------- */
+let games = {};            // id -> {week, order, away, home, owner, pick, winner}
+let mode = "loading";      // "db" | "local"
+let week = guessWeek(), weekPinned = false, edit = false, confirmId = null;
+
+function guessWeek(){
+  const start = Date.UTC(2026, 8, 9); // Mittwoch vor Woche 1
+  return Math.min(18, Math.max(1, Math.floor((Date.now()-start)/6048e5)+1));
+}
+
+/* ---------- Rechnen ---------- */
+function points(g){
+  if(!g.pick || !g.winner) return 0;
+  return g.pick===g.winner ? 1 : -1;
+}
+function stateOf(g){
+  if(!g.winner) return "open";
+  if(!g.pick) return g.winner==="tie" ? "tie" : "nopick";
+  if(g.winner==="tie") return "wrong";
+  return g.pick===g.winner ? "right" : "wrong";
+}
+function byWeek(w){
+  return Object.entries(games).filter(([,g])=>Number(g.week)===w)
+    .map(([id,g])=>({id,...g})).sort((x,y)=>(x.order||0)-(y.order||0) || x.id.localeCompare(y.id));
+}
+function weekStats(w){
+  const list = byWeek(w), s = {a:{pts:0,right:0,wrong:0,open:0,n:0}, b:{pts:0,right:0,wrong:0,open:0,n:0}};
+  for(const g of list){
+    const p = s[g.owner]; if(!p) continue;
+    p.n++; const st = stateOf(g);
+    if(st==="right"){p.right++; p.pts++} else if(st==="wrong"){p.wrong++; p.pts--} else if(st==="open") p.open++;
+  }
+  // Minus zahlt man selbst, das Plus der anderen Person zahlt man auch.
+  s.a.owes = Math.max(-s.a.pts,0) + Math.max(s.b.pts,0);
+  s.b.owes = Math.max(-s.b.pts,0) + Math.max(s.a.pts,0);
+  s.count = list.length; s.decided = s.a.right+s.a.wrong+s.b.right+s.b.wrong;
+  return s;
+}
+const signed = n => n>0 ? "+"+n : n<0 ? "−"+Math.abs(n) : "0";
+const chf = n => "CHF "+n;
+
+/* ---------- DOM-Helfer ---------- */
+function el(tag, props, ...kids){
+  const e = document.createElement(tag);
+  for(const k in (props||{})){
+    const v = props[k];
+    if(v==null || v===false) continue;
+    if(k==="class") e.className = v; else if(k==="text") e.textContent = v;
+    else if(k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if(k==="style") e.style.cssText = v;
+    else e.setAttribute(k, v===true ? "" : v);
+  }
+  for(const c of kids.flat()) if(c!=null) e.append(c);
+  return e;
+}
+const $ = id => document.getElementById(id);
+function teamOf(code){
+  const t = TEAMS[code];
+  if(!code) return {code:"–", city:"", nick:"Gegner nicht erfasst", bg:"transparent", fg:"var(--muted)", unknown:true};
+  return t ? {code, city:t[0], nick:t[1], bg:t[2], fg:t[3]} : {code:String(code||"?").slice(0,4), city:"", nick:String(code||"?"), bg:"#666", fg:"#fff"};
+}
+
+/* ---------- Speichern (Datei data.json im GitHub-Repository) ---------- */
+const TOKEN_KEY = "nfl-tippspiel-key";
+const host = location.hostname, seg = location.pathname.split("/").filter(Boolean);
+const REPO = host.endsWith(".github.io") ? {owner: host.split(".")[0], name: seg[0] && !seg[0].includes(".") ? seg[0] : host} : null;
+const API = REPO ? "https://api.github.com/repos/"+REPO.owner+"/"+REPO.name+"/contents/data.json" : null;
+let sha = null, pending = [], saving = false, saveTimer = null;
+
+function token(){ try{ return localStorage.getItem(TOKEN_KEY) || ""; }catch(e){ return ""; } }
+function applyOp(g, op){
+  if(op.t==="patch"){ if(g[op.id]) g[op.id] = {...g[op.id], ...op.f}; }
+  else if(op.t==="create") g[op.id] = op.doc;
+  else delete g[op.id];
+}
+function change(op){
+  if(mode==="loading") return;
+  applyOp(games, op); render();
+  if(!API){ showNotice("Vorschau: Änderungen werden hier nicht gespeichert."); return; }
+  pending.push(op);
+  if(!token()){ setStatus("Nicht gespeichert"); openKey(); return; }
+  scheduleSave();
+}
+function patch(id, fields){ if(games[id]) change({t:"patch", id, f:fields}); }
+function create(doc){ change({t:"create", id:"w"+doc.week+"-"+Date.now().toString(36), doc}); }
+function removeGame(id){ change({t:"del", id}); }
+
+function showNotice(text, err){
+  const n = $("notice"); n.textContent = text; n.hidden = !text; n.classList.toggle("err", !!err);
+}
+function setStatus(t){ $("status").textContent = t; }
+function scheduleSave(){ clearTimeout(saveTimer); setStatus("Speichert …"); saveTimer = setTimeout(save, 1200); }
+const b64 = s => btoa(unescape(encodeURIComponent(s)));
+const unb64 = s => decodeURIComponent(escape(atob(s.replace(/\s/g, ""))));
+
+async function fetchRemote(){
+  const h = {Accept:"application/vnd.github+json"};
+  if(token()) h.Authorization = "Bearer "+token();
+  const r = await fetch(API, {headers:h, cache:"no-store"});
+  if(!r.ok) throw {status:r.status};
+  const j = await r.json();
+  return {sha:j.sha, games:JSON.parse(unb64(j.content))};
+}
+async function save(){
+  if(saving || !pending.length) return;
+  saving = true;
+  const batch = pending.slice();
+  let ok = false;
+  try{
+    for(let attempt=0; attempt<3 && !ok; attempt++){
+      const remote = await fetchRemote();          // immer auf dem neusten Stand aufbauen
+      const g = remote.games; batch.forEach(op=>applyOp(g, op));
+      const r = await fetch(API, {method:"PUT",
+        headers:{Accept:"application/vnd.github+json", Authorization:"Bearer "+token(), "Content-Type":"application/json"},
+        body:JSON.stringify({message:"Tipps aktualisiert", content:b64(JSON.stringify(g, null, 1)), sha:remote.sha})});
+      if(r.ok){
+        sha = (await r.json()).content.sha;
+        pending = pending.slice(batch.length);
+        games = g; pending.forEach(op=>applyOp(games, op));
+        ok = true;
+      } else if(r.status!==409 && r.status!==422) throw {status:r.status};
+    }
+    if(!ok) throw {};
+    showNotice(""); render();
+    setStatus(pending.length ? "Speichert …" : "Gespeichert");
+  }catch(e){
+    setStatus("Nicht gespeichert");
+    if(e && (e.status===401 || e.status===403 || e.status===404)){
+      showNotice("Der Zugangsschlüssel wurde abgelehnt. Gib ihn neu ein.", true); openKey();
+    } else showNotice("Speichern fehlgeschlagen. Prüfe die Internetverbindung. Beim nächsten Klick versucht es die Seite erneut.", true);
+  }
+  saving = false;
+  if(ok && pending.length) scheduleSave();
+}
+async function refresh(){
+  if(!API || saving || pending.length) return;
+  try{
+    const r = await fetchRemote();
+    if(saving || pending.length || r.sha===sha) return;
+    sha = r.sha; games = r.games; render();
+  }catch(e){}
+}
+function openKey(){ $("key-form").hidden = false; $("key-input").focus(); }
+async function connect(){
+  if(!API){
+    try{ games = await (await fetch("data.json", {cache:"no-store"})).json(); }catch(e){ games = {}; }
+    mode = "local"; setStatus("Vorschau"); loaded(true); return;
+  }
+  try{ const r = await fetchRemote(); sha = r.sha; games = r.games; }
+  catch(e){
+    try{
+      games = await (await fetch("data.json?t="+Date.now(), {cache:"no-store"})).json();
+      showNotice("Der aktuelle Stand konnte nicht direkt geladen werden. Du siehst eine Kopie, die ein paar Minuten alt sein kann.");
+    }catch(e2){ showNotice("Die Tipps konnten nicht geladen werden. Lade die Seite neu.", true); }
+  }
+  mode = "gh"; setStatus(token() ? "" : "Nur lesen"); loaded(true);
+  setInterval(()=>{ if(!document.hidden) refresh(); }, token() ? 30000 : 120000);
+  document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) refresh(); });
+}
+$("key-btn").addEventListener("click", ()=>{ $("key-form").hidden ? openKey() : ($("key-form").hidden = true); });
+$("key-form").addEventListener("submit", e=>{
+  e.preventDefault();
+  const v = $("key-input").value.trim(); if(!v) return;
+  try{ localStorage.setItem(TOKEN_KEY, v); }catch(err){ showNotice("Dieser Browser kann den Schlüssel nicht speichern.", true); return; }
+  $("key-input").value = ""; $("key-form").hidden = true; showNotice(""); setStatus("");
+  if(pending.length) scheduleSave();
+});
+function loaded(definitive){
+  if(!weekPinned){
+    const have = [...new Set(Object.values(games).map(g=>Number(g.week)))].filter(w=>w>=1&&w<=WEEKS).sort((x,y)=>x-y);
+    if(have.length){
+      const open = have.filter(w=>byWeek(w).some(g=>!g.winner));
+      week = open.length ? open[0] : have[have.length-1];
+    }
+    if(definitive) weekPinned = true;
+  }
+  render();
+}
+
+/* ---------- Anzeige ---------- */
+function render(){
+  const all = []; for(let w=1; w<=WEEKS; w++) all.push(weekStats(w));
+  const pot = all.reduce((s,x)=>s+x.a.owes+x.b.owes, 0);
+  $("pot").textContent = chf(pot);
+  renderWeeks(all); renderWeek(all[week-1]); renderSeason(all, pot);
+}
+
+function renderWeeks(all){
+  const box = $("weeks"); const keep = box.scrollLeft;
+  box.replaceChildren(...all.map((s,i)=>{
+    const w = i+1, hasOpen = s.count && s.decided < s.count - (s.count - s.a.open - s.b.open - s.decided) && (s.a.open+s.b.open)>0;
+    return el("button", {class:"wk"+(s.count?" has":"")+(hasOpen?" open":""), "aria-current": w===week ? "true" : null,
+      "aria-label": weekLong(w), title: weekLong(w), text: weekShort(w), onclick:()=>{ week=w; weekPinned=true; confirmId=null; render(); }});
+  }));
+  box.scrollLeft = keep;
+  const cur = box.querySelector('[aria-current="true"]');
+  if(cur && (cur.offsetLeft < box.scrollLeft || cur.offsetLeft+cur.offsetWidth > box.scrollLeft+box.clientWidth))
+    box.scrollLeft = cur.offsetLeft - box.clientWidth/2;
+}
+
+function renderWeek(s){
+  $("week-title").textContent = weekLong(week);
+  $("edit-toggle").setAttribute("aria-pressed", String(edit));
+  $("edit-toggle").textContent = edit ? "Fertig" : "Spiele verwalten";
+  $("add-form").hidden = !edit;
+  if(document.activeElement !== $("add-owner")) $("add-owner").value = s.b.n < s.a.n ? "b" : "a"; // gleich viele Spiele pro Person, links beginnt
+
+  const openN = s.a.open+s.b.open;
+  $("settle").replaceChildren(
+    ...PLAYERS.map(p=>el("div", {class:"p"+p.id},
+      el("div", {class:"k", text:p.name+" zahlt"}),
+      el("div", {class:"v num", text:chf(s[p.id].owes)}),
+      el("div", {class:"sub", text:"Stand "+signed(s[p.id].pts)+" · "+s[p.id].right+" richtig, "+s[p.id].wrong+" falsch"}))),
+    el("div", null,
+      el("div", {class:"k", text:"Kasse diese Woche"}),
+      el("div", {class:"v num", text:chf(s.a.owes+s.b.owes)}),
+      el("div", {class:"sub", text: !s.count ? "Noch keine Spiele erfasst" : openN ? openN+(openN===1?" Spiel":" Spiele")+" noch offen" : "Alle Spiele gewertet"}))
+  );
+
+  const list = byWeek(week);
+  $("cols").replaceChildren(...PLAYERS.map(p=>{
+    const mine = list.filter(g=>g.owner===p.id);
+    return el("div", {class:"col", "data-p":p.id},
+      el("div", {class:"colhead"},
+        el("div", {class:"pname", text:p.name}),
+        el("div", {class:"pscore num", text:signed(s[p.id].pts), title:"Punkte diese Woche"})),
+      mine.length ? mine.map(g=>gameCard(g, p)) :
+        el("div", {class:"empty", text: edit ? "Füge oben ein Spiel für "+p.name+" hinzu." : "Noch keine Spiele für "+p.name+" in dieser Woche. Über «Spiele verwalten» kannst du welche erfassen."}));
+  }));
+}
+
+function gameCard(g, p){
+  const st = stateOf(g);
+  const row = side=>{
+    const t = teamOf(g[side]);
+    return el("div", {class:"row"},
+      el("button", {class:"pick", "aria-pressed": String(g.pick===side), title:"Tipp auf "+t.nick,
+          onclick:()=>patch(g.id, {pick: g.pick===side ? null : side})},
+        el("span", {class:"chip", style:"background:"+t.bg+";color:"+t.fg, text:t.code}),
+        el("span", {class:"tname"}, t.nick, side==="home" && g.away && g.home ? el("span", {class:"at", text:"  Heim"}) : null),
+        g.pick===side ? el("span", {class:"tag", text:"Tipp"}) : null),
+      el("button", {class:"win", "aria-pressed": String(g.winner===side), title:t.nick+" hat gewonnen",
+          onclick:()=>patch(g.id, {winner: g.winner===side ? null : side}), text: g.winner===side ? "✓ Sieg" : "Sieg"}));
+  };
+  const pill = {right:["right","+1 richtig"], wrong:["wrong", g.winner==="tie" ? "−1 Unentschieden" : "−1 falsch"], tie:["","Unentschieden, kein Tipp"],
+    nopick:["","Kein Tipp, 0"], open:["", g.pick ? "Getippt, Resultat offen" : "Noch kein Tipp"]}[st];
+  const foot = el("div", {class:"gfoot"}, el("span", {class:"pill "+pill[0], text:pill[1]}));
+  if(edit){
+    const other = PLAYERS.find(x=>x.id!==p.id);
+    foot.append(el("span", {class:"sp"}),
+      el("button", {class:"ghost", "aria-pressed":String(g.winner==="tie"), text:"Unentschieden", onclick:()=>patch(g.id, {winner: g.winner==="tie" ? null : "tie"})}),
+      el("button", {class:"ghost", text:"Zu "+other.name, onclick:()=>patch(g.id, {owner: other.id})}),
+      el("button", {class:"ghost danger", text: confirmId===g.id ? "Wirklich löschen?" : "Löschen",
+        onclick:()=>{ if(confirmId===g.id){ confirmId=null; removeGame(g.id); } else { confirmId=g.id; render(); } }}));
+  }
+  return el("article", {class:"game", "data-s":st},
+    el("div", {class:"ghead"}, el("span", {text:"Tipp"}), el("span", {text:"Resultat"})),
+    row("away"), row("home"), foot);
+}
+
+function renderSeason(all, pot){
+  const tot = {a:{pts:0,right:0,wrong:0,owes:0}, b:{pts:0,right:0,wrong:0,owes:0}};
+  const played = [];
+  all.forEach((s,i)=>{
+    for(const k of ["a","b"]){ tot[k].pts+=s[k].pts; tot[k].right+=s[k].right; tot[k].wrong+=s[k].wrong; tot[k].owes+=s[k].owes; }
+    if(s.count) played.push({w:i+1, s});
+  });
+  const quote = t => t.right+t.wrong ? Math.round(100*t.right/(t.right+t.wrong))+" % Trefferquote" : "Noch keine Wertung";
+  $("tiles").replaceChildren(
+    ...PLAYERS.map(p=>el("div", {class:"tile p"+p.id},
+      el("div", {class:"k", text:p.name}),
+      el("div", {class:"v pc num", text:signed(tot[p.id].pts)}),
+      el("div", {class:"sub", text:tot[p.id].right+" richtig, "+tot[p.id].wrong+" falsch · "+quote(tot[p.id])}),
+      el("div", {class:"sub", text:"Bisher "+chf(tot[p.id].owes)+" in die Kasse gezahlt"}))),
+    el("div", {class:"tile"},
+      el("div", {class:"k", text:"Kasse"}),
+      el("div", {class:"v num", text:chf(pot)}),
+      el("div", {class:"sub", text: played.length+(played.length===1?" Woche":" Wochen")+" erfasst"}))
+  );
+  renderChart(played.filter(x=>x.s.decided>0));
+
+  if(!played.length){ $("table").replaceChildren(el("div", {class:"empty", text:"Noch keine Spiele erfasst."})); return; }
+  const cls = n => n>0 ? "pos" : n<0 ? "neg" : "";
+  const head = el("thead", null, el("tr", null, ...["Woche", PLAYERS[0].name, "Bilanz", PLAYERS[1].name, "Bilanz", PLAYERS[0].name+" zahlt", PLAYERS[1].name+" zahlt", "Kasse"].map(t=>el("th", {text:t}))));
+  const body = el("tbody", null, ...played.map(({w,s})=>el("tr", {title:"Zu "+weekLong(w), onclick:()=>{ week=w; weekPinned=true; location.hash="woche"; render(); }},
+    el("td", {text:weekLong(w)}),
+    el("td", {class:cls(s.a.pts), text:signed(s.a.pts)}), el("td", {text:s.a.right+"–"+s.a.wrong}),
+    el("td", {class:cls(s.b.pts), text:signed(s.b.pts)}), el("td", {text:s.b.right+"–"+s.b.wrong}),
+    el("td", {text:chf(s.a.owes)}), el("td", {text:chf(s.b.owes)}), el("td", {text:chf(s.a.owes+s.b.owes)}))));
+  const foot = el("tfoot", null, el("tr", null,
+    el("td", {text:"Total"}),
+    el("td", {class:cls(tot.a.pts), text:signed(tot.a.pts)}), el("td", {text:tot.a.right+"–"+tot.a.wrong}),
+    el("td", {class:cls(tot.b.pts), text:signed(tot.b.pts)}), el("td", {text:tot.b.right+"–"+tot.b.wrong}),
+    el("td", {text:chf(tot.a.owes)}), el("td", {text:chf(tot.b.owes)}), el("td", {text:chf(pot)})));
+  $("table").replaceChildren(el("table", null, head, body, foot));
+}
+
+function renderChart(rows){
+  const box = $("chart");
+  if(!rows.length){ box.replaceChildren(el("div", {class:"empty", text:"Sobald die ersten Resultate eingetragen sind, erscheint hier der Verlauf."})); return; }
+  const NS = "http://www.w3.org/2000/svg";
+  const sv = (tag, at, text)=>{ const e = document.createElementNS(NS, tag); for(const k in at) e.setAttribute(k, at[k]); if(text!=null) e.textContent = text; return e; };
+  const W=720, H=260, L=38, R=96, T=16, B=30;
+  let ca=0, cb=0; const A=[0], Bv=[0];
+  rows.forEach(r=>{ ca+=r.s.a.pts; cb+=r.s.b.pts; A.push(ca); Bv.push(cb); });
+  const lo = Math.min(0, ...A, ...Bv), hi = Math.max(0, ...A, ...Bv);
+  const span = Math.max(hi-lo, 2), step = span<=8 ? 1 : span<=16 ? 2 : span<=40 ? 5 : 10;
+  const y0 = Math.floor(lo/step)*step, y1 = Math.max(Math.ceil(hi/step)*step, y0+step);
+  const n = A.length-1;
+  const X = i => L + (W-L-R)*(n ? i/n : 0), Y = v => T + (H-T-B)*(1-(v-y0)/(y1-y0));
+  const svg = sv("svg", {viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"Kumulierter Punktestand beider Personen nach Woche"});
+  for(let v=y0; v<=y1; v+=step){
+    svg.append(sv("line", {x1:L, x2:W-R, y1:Y(v), y2:Y(v), stroke:"var(--line)", "stroke-width": v===0 ? 2 : 1, "stroke-dasharray": v===0 ? "" : "3 4"}));
+    svg.append(sv("text", {x:L-8, y:Y(v)+4, "text-anchor":"end", "font-size":12, fill:"var(--muted)"}, signed(v)));
+  }
+  const every = Math.ceil(n/12);
+  rows.forEach((r,i)=>{ if(i%every===0 || i===n-1) svg.append(sv("text", {x:X(i+1), y:H-8, "text-anchor":"middle", "font-size":12, fill:"var(--muted)"}, weekShort(r.w))); });
+  svg.append(sv("text", {x:X(0), y:H-8, "text-anchor":"middle", "font-size":12, fill:"var(--muted)"}, "Start"));
+  const ends = [[A,"var(--a)",PLAYERS[0].name],[Bv,"var(--b)",PLAYERS[1].name]].map(([arr,col,name])=>{
+    svg.append(sv("polyline", {points:arr.map((v,i)=>X(i)+","+Y(v)).join(" "), fill:"none", stroke:col, "stroke-width":3, "stroke-linejoin":"round", "stroke-linecap":"round"}));
+    arr.forEach((v,i)=>svg.append(sv("circle", {cx:X(i), cy:Y(v), r: i===n ? 5 : 3, fill:col})));
+    return {y:Y(arr[n]), col, label:name+" "+signed(arr[n])};
+  });
+  if(Math.abs(ends[0].y-ends[1].y) < 16){ const m=(ends[0].y+ends[1].y)/2, up = ends[0].y<=ends[1].y ? 0 : 1; ends[up].y = m-8; ends[1-up].y = m+8; }
+  ends.forEach(e=>svg.append(sv("text", {x:X(n)+10, y:e.y+4, "font-size":13, "font-weight":600, fill:e.col}, e.label)));
+  box.replaceChildren(svg);
+}
+
+/* ---------- Bedienung ---------- */
+function route(){
+  const v = location.hash==="#saison" ? "saison" : "woche";
+  $("view-woche").hidden = v!=="woche"; $("view-saison").hidden = v!=="saison";
+  $("tab-woche").setAttribute("aria-current", v==="woche" ? "page" : "false");
+  $("tab-saison").setAttribute("aria-current", v==="saison" ? "page" : "false");
+}
+addEventListener("hashchange", route);
+
+function fillSelects(){
+  const opts = () => Object.keys(TEAMS).sort((x,y)=>(TEAMS[x][0]+TEAMS[x][1]).localeCompare(TEAMS[y][0]+TEAMS[y][1]))
+    .map(c=>el("option", {value:c, text:TEAMS[c][0]+" "+TEAMS[c][1]}));
+  $("add-away").append(el("option", {value:"", text:"Team wählen"}), ...opts());
+  $("add-home").append(el("option", {value:"", text:"Team wählen"}), ...opts());
+  $("add-owner").append(...PLAYERS.map(p=>el("option", {value:p.id, text:p.name})));
+}
+$("add-form").addEventListener("submit", e=>{
+  e.preventDefault();
+  const away = $("add-away").value, home = $("add-home").value, owner = $("add-owner").value;
+  if(!away || !home){ showNotice("Wähle beide Teams aus.", true); return; }
+  if(away===home){ showNotice("Ein Team kann nicht gegen sich selbst spielen.", true); return; }
+  showNotice("");
+  create({week, order:Date.now(), away, home, owner, pick:null, winner:null});
+  $("add-away").value = ""; $("add-home").value = ""; $("add-owner").blur();
+});
+$("edit-toggle").addEventListener("click", ()=>{ edit = !edit; confirmId = null; render(); });
+
+function start(saved){
+  if(saved && saved.week){ week = saved.week; weekPinned = true; edit = !!saved.edit; }
+  fillSelects(); route(); render(); connect();
+}
+start({});
+</script>
+</body>
+</html>

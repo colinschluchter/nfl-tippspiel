@@ -1,0 +1,2450 @@
+{
+ "w01-a1": {
+  "away": "NE",
+  "home": "SEA",
+  "order": 1,
+  "owner": "a",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-a2": {
+  "away": "NO",
+  "home": "DET",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-a3": {
+  "away": "BAL",
+  "home": "IND",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 1,
+  "winner": "away"
+ },
+ "w01-a4": {
+  "away": "NYJ",
+  "home": "TEN",
+  "order": 7,
+  "owner": "a",
+  "pick": "away",
+  "week": 1,
+  "winner": "away"
+ },
+ "w01-a5": {
+  "away": "ATL",
+  "home": "PIT",
+  "order": 9,
+  "owner": "a",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-a6": {
+  "away": "GB",
+  "home": "MIN",
+  "order": 11,
+  "owner": "a",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-a7": {
+  "away": "ARI",
+  "home": "LAC",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 1,
+  "winner": "away"
+ },
+ "w01-a8": {
+  "away": "DAL",
+  "home": "NYG",
+  "order": 15,
+  "owner": "a",
+  "pick": "away",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-b1": {
+  "away": "SF",
+  "home": "LAR",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 1,
+  "winner": "away"
+ },
+ "w01-b2": {
+  "away": "TB",
+  "home": "CIN",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-b3": {
+  "away": "CLE",
+  "home": "JAX",
+  "order": 6,
+  "owner": "b",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-b4": {
+  "away": "BUF",
+  "home": "HOU",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 1,
+  "winner": "away"
+ },
+ "w01-b5": {
+  "away": "CHI",
+  "home": "CAR",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 1,
+  "winner": "away"
+ },
+ "w01-b6": {
+  "away": "MIA",
+  "home": "LV",
+  "order": 12,
+  "owner": "b",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-b7": {
+  "away": "WAS",
+  "home": "PHI",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 1,
+  "winner": "home"
+ },
+ "w01-b8": {
+  "away": "DEN",
+  "home": "KC",
+  "order": 16,
+  "owner": "b",
+  "pick": "away",
+  "week": 1,
+  "winner": "home"
+ },
+ "w02-a1": {
+  "away": "DET",
+  "home": "BUF",
+  "order": 1,
+  "owner": "a",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w02-a2": {
+  "away": "GB",
+  "home": "NYJ",
+  "order": 3,
+  "owner": "a",
+  "pick": "away",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-a3": {
+  "away": "PHI",
+  "home": "TEN",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-a4": {
+  "away": "CLE",
+  "home": "TB",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-a5": {
+  "away": "CAR",
+  "home": "ATL",
+  "order": 9,
+  "owner": "a",
+  "pick": "away",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-a6": {
+  "away": "JAX",
+  "home": "DEN",
+  "order": 11,
+  "owner": "a",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w02-a7": {
+  "away": "MIA",
+  "home": "SF",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w02-a8": {
+  "away": "IND",
+  "home": "KC",
+  "order": 15,
+  "owner": "a",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w02-b1": {
+  "away": "CIN",
+  "home": "HOU",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-b2": {
+  "away": "NO",
+  "home": "BAL",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-b3": {
+  "away": "MIN",
+  "home": "CHI",
+  "order": 6,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-b4": {
+  "away": "PIT",
+  "home": "NE",
+  "order": 8,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w02-b5": {
+  "away": "LV",
+  "home": "LAC",
+  "order": 10,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-b6": {
+  "away": "WAS",
+  "home": "DAL",
+  "order": 12,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w02-b7": {
+  "away": "SEA",
+  "home": "ARI",
+  "order": 14,
+  "owner": "b",
+  "pick": "away",
+  "week": 2,
+  "winner": "away"
+ },
+ "w02-b8": {
+  "away": "NYG",
+  "home": "LAR",
+  "order": 16,
+  "owner": "b",
+  "pick": "home",
+  "week": 2,
+  "winner": "home"
+ },
+ "w03-a1": {
+  "away": "CIN",
+  "home": "PIT",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-a2": {
+  "away": "TEN",
+  "home": "NYG",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-a3": {
+  "away": "NYJ",
+  "home": "DET",
+  "order": 5,
+  "owner": "a",
+  "pick": "home",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-a4": {
+  "away": "KC",
+  "home": "MIA",
+  "order": 7,
+  "owner": "a",
+  "pick": "away",
+  "week": 3,
+  "winner": "away"
+ },
+ "w03-a5": {
+  "away": "HOU",
+  "home": "IND",
+  "order": 9,
+  "owner": "a",
+  "pick": "away",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-a6": {
+  "away": "MIN",
+  "home": "TB",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 3,
+  "winner": "away"
+ },
+ "w03-a7": {
+  "away": "BAL",
+  "home": "DAL",
+  "order": 13,
+  "owner": "a",
+  "pick": "away",
+  "week": 3,
+  "winner": "away"
+ },
+ "w03-a8": {
+  "away": "PHI",
+  "home": "CHI",
+  "order": 15,
+  "owner": "a",
+  "pick": "away",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-b1": {
+  "away": "ATL",
+  "home": "GB",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 3,
+  "winner": "away"
+ },
+ "w03-b2": {
+  "away": "NE",
+  "home": "JAX",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-b3": {
+  "away": "SEA",
+  "home": "WAS",
+  "order": 6,
+  "owner": "b",
+  "pick": "away",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-b4": {
+  "away": "CAR",
+  "home": "CLE",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-b5": {
+  "away": "LAC",
+  "home": "BUF",
+  "order": 10,
+  "owner": "b",
+  "pick": "home",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-b6": {
+  "away": "ARI",
+  "home": "SF",
+  "order": 12,
+  "owner": "b",
+  "pick": "home",
+  "week": 3,
+  "winner": "home"
+ },
+ "w03-b7": {
+  "away": "LV",
+  "home": "NO",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 3,
+  "winner": "away"
+ },
+ "w03-b8": {
+  "away": "LAR",
+  "home": "DEN",
+  "order": 16,
+  "owner": "b",
+  "pick": "away",
+  "week": 3,
+  "winner": "home"
+ },
+ "w04-a1": {
+  "away": "IND",
+  "home": "WAS",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-a2": {
+  "away": "NYJ",
+  "home": "CHI",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-a3": {
+  "away": "JAX",
+  "home": "CIN",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-a4": {
+  "away": "TEN",
+  "home": "BAL",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-a5": {
+  "away": "GB",
+  "home": "TB",
+  "order": 9,
+  "owner": "a",
+  "pick": "away",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-a6": {
+  "away": "KC",
+  "home": "LV",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-a7": {
+  "away": "LAC",
+  "home": "SEA",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-a8": {
+  "away": "ATL",
+  "home": "NO",
+  "order": 15,
+  "owner": "a",
+  "pick": "home",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-b1": {
+  "away": "PIT",
+  "home": "CLE",
+  "order": 2,
+  "owner": "b",
+  "pick": "away",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-b2": {
+  "away": "DAL",
+  "home": "HOU",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-b3": {
+  "away": "NE",
+  "home": "BUF",
+  "order": 6,
+  "owner": "b",
+  "pick": "home",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-b4": {
+  "away": "ARI",
+  "home": "NYG",
+  "order": 8,
+  "owner": "b",
+  "pick": "home",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-b5": {
+  "away": "LAR",
+  "home": "PHI",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 4,
+  "winner": "away"
+ },
+ "w04-b6": {
+  "away": "MIA",
+  "home": "MIN",
+  "order": 12,
+  "owner": "b",
+  "pick": "home",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-b7": {
+  "away": "DEN",
+  "home": "SF",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 4,
+  "winner": "home"
+ },
+ "w04-b8": {
+  "away": "DET",
+  "home": "CAR",
+  "order": 16,
+  "owner": "b",
+  "pick": "away",
+  "week": 4,
+  "winner": "home"
+ },
+ "w05-a1": {
+  "away": "TB",
+  "home": "DAL",
+  "order": 1,
+  "owner": "a",
+  "pick": "home",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-a2": {
+  "away": "NYG",
+  "home": "WAS",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 5,
+  "winner": "tie"
+ },
+ "w05-a3": {
+  "away": "IND",
+  "home": "PIT",
+  "order": 5,
+  "owner": "a",
+  "pick": "home",
+  "week": 5,
+  "winner": "home"
+ },
+ "w05-a4": {
+  "away": "MIN",
+  "home": "NO",
+  "order": 7,
+  "owner": "a",
+  "pick": "away",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-a5": {
+  "away": "CIN",
+  "home": "MIA",
+  "order": 9,
+  "owner": "a",
+  "pick": "away",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-a6": {
+  "away": "DEN",
+  "home": "LAC",
+  "order": 11,
+  "owner": "a",
+  "pick": "home",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-a7": {
+  "away": "SF",
+  "home": "SEA",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-a8": {
+  "away": "BUF",
+  "home": "LAR",
+  "order": 15,
+  "owner": "a",
+  "pick": "away",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-b1": {
+  "away": "PHI",
+  "home": "JAX",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 5,
+  "winner": "home"
+ },
+ "w05-b2": {
+  "away": "CLE",
+  "home": "NYJ",
+  "order": 4,
+  "owner": "b",
+  "pick": "away",
+  "week": 5,
+  "winner": "home"
+ },
+ "w05-b3": {
+  "away": "HOU",
+  "home": "TEN",
+  "order": 6,
+  "owner": "b",
+  "pick": "away",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-b4": {
+  "away": "LV",
+  "home": "NE",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 5,
+  "winner": "home"
+ },
+ "w05-b5": {
+  "away": "CHI",
+  "home": "GB",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 5,
+  "winner": "home"
+ },
+ "w05-b6": {
+  "away": "DET",
+  "home": "ARI",
+  "order": 12,
+  "owner": "b",
+  "pick": "away",
+  "week": 5,
+  "winner": "away"
+ },
+ "w05-b7": {
+  "away": "BAL",
+  "home": "ATL",
+  "order": 14,
+  "owner": "b",
+  "pick": "away",
+  "week": 5,
+  "winner": "away"
+ },
+ "w06-a1": {
+  "away": "SEA",
+  "home": "DEN",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 6,
+  "winner": "home"
+ },
+ "w06-a2": {
+  "away": "TEN",
+  "home": "IND",
+  "order": 3,
+  "owner": "a",
+  "pick": "away",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-a3": {
+  "away": "PIT",
+  "home": "TB",
+  "order": 5,
+  "owner": "a",
+  "pick": "home",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-a4": {
+  "away": "NO",
+  "home": "NYG",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-a5": {
+  "away": "NYJ",
+  "home": "NE",
+  "order": 9,
+  "owner": "a",
+  "pick": "home",
+  "week": 6,
+  "winner": "home"
+ },
+ "w06-a6": {
+  "away": "LAC",
+  "home": "KC",
+  "order": 11,
+  "owner": "a",
+  "pick": "home",
+  "week": 6,
+  "winner": "home"
+ },
+ "w06-a7": {
+  "away": "DAL",
+  "home": "GB",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 6,
+  "winner": "home"
+ },
+ "w06-b1": {
+  "away": "HOU",
+  "home": "JAX",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-b2": {
+  "away": "CAR",
+  "home": "PHI",
+  "order": 4,
+  "owner": "b",
+  "pick": "away",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-b3": {
+  "away": "BAL",
+  "home": "CLE",
+  "order": 6,
+  "owner": "b",
+  "pick": "away",
+  "week": 6,
+  "winner": "home"
+ },
+ "w06-b4": {
+  "away": "CHI",
+  "home": "ATL",
+  "order": 8,
+  "owner": "b",
+  "pick": "home",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-b5": {
+  "away": "ARI",
+  "home": "LAR",
+  "order": 10,
+  "owner": "b",
+  "pick": "home",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-b6": {
+  "away": "BUF",
+  "home": "LV",
+  "order": 12,
+  "owner": "b",
+  "pick": "away",
+  "week": 6,
+  "winner": "away"
+ },
+ "w06-b7": {
+  "away": "WAS",
+  "home": "SF",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 6,
+  "winner": "home"
+ },
+ "w07-a1": {
+  "away": "PIT",
+  "home": "NO",
+  "order": 1,
+  "owner": "a",
+  "pick": "home",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-a2": {
+  "away": "MIA",
+  "home": "NYJ",
+  "order": 3,
+  "owner": "a",
+  "pick": "away",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-a3": {
+  "away": "CIN",
+  "home": "BAL",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-a4": {
+  "away": "IND",
+  "home": "MIN",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 7,
+  "winner": "home"
+ },
+ "w07-a5": {
+  "away": "DEN",
+  "home": "ARI",
+  "order": 9,
+  "owner": "a",
+  "pick": "away",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-a6": {
+  "away": "LAR",
+  "home": "LV",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-a7": {
+  "away": "DAL",
+  "home": "PHI",
+  "order": 13,
+  "owner": "a",
+  "pick": "away",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-b1": {
+  "away": "NE",
+  "home": "CHI",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 7,
+  "winner": "home"
+ },
+ "w07-b2": {
+  "away": "TB",
+  "home": "CAR",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-b3": {
+  "away": "NYG",
+  "home": "HOU",
+  "order": 6,
+  "owner": "b",
+  "pick": "home",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-b4": {
+  "away": "CLE",
+  "home": "TEN",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 7,
+  "winner": "away"
+ },
+ "w07-b5": {
+  "away": "SF",
+  "home": "ATL",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 7,
+  "winner": "home"
+ },
+ "w07-b6": {
+  "away": "GB",
+  "home": "DET",
+  "order": 12,
+  "owner": "b",
+  "pick": "home",
+  "week": 7,
+  "winner": "home"
+ },
+ "w07-b7": {
+  "away": "KC",
+  "home": "SEA",
+  "order": 14,
+  "owner": "b",
+  "pick": "away",
+  "week": 7,
+  "winner": "home"
+ },
+ "w08-a1": {
+  "away": "CAR",
+  "home": "GB",
+  "order": 1,
+  "owner": "a",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-a2": {
+  "away": "IND",
+  "home": "JAX",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-a3": {
+  "away": "ATL",
+  "home": "TB",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-a4": {
+  "away": "MIN",
+  "home": "DET",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-a5": {
+  "away": "TEN",
+  "home": "CIN",
+  "order": 9,
+  "owner": "a",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-a6": {
+  "away": "NE",
+  "home": "MIA",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 8,
+  "winner": "away"
+ },
+ "w08-a7": {
+  "away": "PHI",
+  "home": "WAS",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-b1": {
+  "away": "ARI",
+  "home": "DAL",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 8,
+  "winner": "away"
+ },
+ "w08-b2": {
+  "away": "CLE",
+  "home": "PIT",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-b3": {
+  "away": "BAL",
+  "home": "BUF",
+  "order": 6,
+  "owner": "b",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-b4": {
+  "away": "LV",
+  "home": "NYJ",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 8,
+  "winner": "away"
+ },
+ "w08-b5": {
+  "away": "LAC",
+  "home": "LAR",
+  "order": 10,
+  "owner": "b",
+  "pick": "home",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-b6": {
+  "away": "KC",
+  "home": "DEN",
+  "order": 12,
+  "owner": "b",
+  "pick": "away",
+  "week": 8,
+  "winner": "home"
+ },
+ "w08-b7": {
+  "away": "CHI",
+  "home": "SEA",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 8,
+  "winner": "away"
+ },
+ "w09-a1": {
+  "away": "JAX",
+  "home": "BAL",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-a2": {
+  "away": "CLE",
+  "home": "NO",
+  "order": 3,
+  "owner": "a",
+  "pick": "away",
+  "week": 9,
+  "winner": "home"
+ },
+ "w09-a3": {
+  "away": "DEN",
+  "home": "CAR",
+  "order": 5,
+  "owner": "a",
+  "pick": "home",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-a4": {
+  "away": "NYG",
+  "home": "PHI",
+  "order": 7,
+  "owner": "a",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-a5": {
+  "away": "DET",
+  "home": "MIA",
+  "order": 9,
+  "owner": "a",
+  "pick": "home",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-a6": {
+  "away": "ARI",
+  "home": "SEA",
+  "order": 11,
+  "owner": "a",
+  "pick": "home",
+  "week": 9,
+  "winner": "home"
+ },
+ "w09-a7": {
+  "away": "GB",
+  "home": "NE",
+  "order": 13,
+  "owner": "a",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-a8": {
+  "away": "BUF",
+  "home": "MIN",
+  "order": 15,
+  "owner": "a",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-b1": {
+  "away": "CIN",
+  "home": "ATL",
+  "order": 2,
+  "owner": "b",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-b2": {
+  "away": "NYJ",
+  "home": "KC",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 9,
+  "winner": "home"
+ },
+ "w09-b3": {
+  "away": "DAL",
+  "home": "IND",
+  "order": 6,
+  "owner": "b",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-b4": {
+  "away": "LAR",
+  "home": "WAS",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-b5": {
+  "away": "HOU",
+  "home": "LAC",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 9,
+  "winner": "away"
+ },
+ "w09-b6": {
+  "away": "LV",
+  "home": "SF",
+  "order": 12,
+  "owner": "b",
+  "pick": "home",
+  "week": 9,
+  "winner": "home"
+ },
+ "w09-b7": {
+  "away": "TB",
+  "home": "CHI",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 9,
+  "winner": "home"
+ },
+ "w10-a1": {
+  "away": "WAS",
+  "home": "NYG",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-a2": {
+  "away": "CAR",
+  "home": "NO",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-a3": {
+  "away": "HOU",
+  "home": "CLE",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 10,
+  "winner": "home"
+ },
+ "w10-a4": {
+  "away": "JAX",
+  "home": "TEN",
+  "order": 7,
+  "owner": "a",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-a5": {
+  "away": "KC",
+  "home": "ATL",
+  "order": 9,
+  "owner": "a",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-a6": {
+  "away": "SEA",
+  "home": "LV",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-a7": {
+  "away": "PIT",
+  "home": "CIN",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 10,
+  "winner": "home"
+ },
+ "w10-b1": {
+  "away": "NE",
+  "home": "DET",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 10,
+  "winner": "home"
+ },
+ "w10-b2": {
+  "away": "MIA",
+  "home": "IND",
+  "order": 4,
+  "owner": "b",
+  "pick": "away",
+  "week": 10,
+  "winner": "home"
+ },
+ "w10-b3": {
+  "away": "MIN",
+  "home": "GB",
+  "order": 6,
+  "owner": "b",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-b4": {
+  "away": "BUF",
+  "home": "NYJ",
+  "order": 8,
+  "owner": "b",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-b5": {
+  "away": "LAR",
+  "home": "ARI",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-b6": {
+  "away": "SF",
+  "home": "DAL",
+  "order": 12,
+  "owner": "b",
+  "pick": "away",
+  "week": 10,
+  "winner": "away"
+ },
+ "w10-b7": {
+  "away": "LAC",
+  "home": "BAL",
+  "order": 14,
+  "owner": "b",
+  "pick": "home",
+  "week": 10,
+  "winner": "away"
+ },
+ "w11-a1": {
+  "away": "NO",
+  "home": "CHI",
+  "order": 1,
+  "owner": "a",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-a2": {
+  "away": "BAL",
+  "home": "CAR",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-a3": {
+  "away": "TEN",
+  "home": "DAL",
+  "order": 5,
+  "owner": "a",
+  "pick": "away",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-a4": {
+  "away": "PIT",
+  "home": "PHI",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-a5": {
+  "away": "LV",
+  "home": "DEN",
+  "order": 9,
+  "owner": "a",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-a6": {
+  "away": "MIN",
+  "home": "SF",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-b1": {
+  "away": "IND",
+  "home": "HOU",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-b2": {
+  "away": "TB",
+  "home": "DET",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-b3": {
+  "away": "MIA",
+  "home": "BUF",
+  "order": 6,
+  "owner": "b",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-b4": {
+  "away": "ARI",
+  "home": "KC",
+  "order": 8,
+  "owner": "b",
+  "pick": "home",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-b5": {
+  "away": "NYJ",
+  "home": "LAC",
+  "order": 10,
+  "owner": "b",
+  "pick": "home",
+  "week": 11,
+  "winner": "away"
+ },
+ "w11-b6": {
+  "away": "JAX",
+  "home": "NYG",
+  "order": 12,
+  "owner": "b",
+  "pick": "away",
+  "week": 11,
+  "winner": "home"
+ },
+ "w11-b7": {
+  "away": "CIN",
+  "home": "WAS",
+  "order": 14,
+  "owner": "b",
+  "pick": "away",
+  "week": 11,
+  "winner": "home"
+ },
+ "w12-a1": {
+  "away": "CHI",
+  "home": "DET",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-a2": {
+  "away": "KC",
+  "home": "BUF",
+  "order": 3,
+  "owner": "a",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-a3": {
+  "away": "ATL",
+  "home": "MIN",
+  "order": 5,
+  "owner": "a",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-a4": {
+  "away": "TEN",
+  "home": "JAX",
+  "order": 7,
+  "owner": "a",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-a5": {
+  "away": "NO",
+  "home": "CIN",
+  "order": 9,
+  "owner": "a",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-a6": {
+  "away": "NE",
+  "home": "LAC",
+  "order": 11,
+  "owner": "a",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-a7": {
+  "away": "SEA",
+  "home": "SF",
+  "order": 13,
+  "owner": "a",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-a8": {
+  "away": "CAR",
+  "home": "TB",
+  "order": 15,
+  "owner": "a",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-b1": {
+  "away": "GB",
+  "home": "LAR",
+  "order": 2,
+  "owner": "b",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-b2": {
+  "away": "PHI",
+  "home": "DAL",
+  "order": 4,
+  "owner": "b",
+  "pick": "home",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-b3": {
+  "away": "DEN",
+  "home": "PIT",
+  "order": 6,
+  "owner": "b",
+  "pick": "away",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-b4": {
+  "away": "BAL",
+  "home": "HOU",
+  "order": 8,
+  "owner": "b",
+  "pick": "home",
+  "week": 12,
+  "winner": "home"
+ },
+ "w12-b5": {
+  "away": "NYJ",
+  "home": "MIA",
+  "order": 10,
+  "owner": "b",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-b6": {
+  "away": "NYG",
+  "home": "IND",
+  "order": 12,
+  "owner": "b",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-b7": {
+  "away": "WAS",
+  "home": "ARI",
+  "order": 14,
+  "owner": "b",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w12-b8": {
+  "away": "LV",
+  "home": "CLE",
+  "order": 16,
+  "owner": "b",
+  "pick": "away",
+  "week": 12,
+  "winner": "away"
+ },
+ "w13-01": {
+  "away": "KC",
+  "home": "LAR",
+  "order": 1,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "away"
+ },
+ "w13-02": {
+  "away": "DET",
+  "home": "ATL",
+  "order": 2,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "away"
+ },
+ "w13-03": {
+  "away": "JAX",
+  "home": "CHI",
+  "order": 3,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-04": {
+  "away": "CIN",
+  "home": "CLE",
+  "order": 4,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-05": {
+  "away": "WAS",
+  "home": "TEN",
+  "order": 5,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-06": {
+  "away": "GB",
+  "home": "NO",
+  "order": 6,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "away"
+ },
+ "w13-07": {
+  "away": "SF",
+  "home": "NYG",
+  "order": 7,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "away"
+ },
+ "w13-08": {
+  "away": "LAC",
+  "home": "TB",
+  "order": 8,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-09": {
+  "away": "MIA",
+  "home": "DEN",
+  "order": 9,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-10": {
+  "away": "PHI",
+  "home": "ARI",
+  "order": 10,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-11": {
+  "away": "CAR",
+  "home": "MIN",
+  "order": 11,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-12": {
+  "away": "BUF",
+  "home": "NE",
+  "order": 12,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-13": {
+  "away": "HOU",
+  "home": "PIT",
+  "order": 13,
+  "owner": "a",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w13-14": {
+  "away": "DAL",
+  "home": "SEA",
+  "order": 14,
+  "owner": "b",
+  "pick": null,
+  "week": 13,
+  "winner": "home"
+ },
+ "w14-01": {
+  "away": "MIN",
+  "home": "NE",
+  "order": 1,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-02": {
+  "away": "KC",
+  "home": "CIN",
+  "order": 2,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-03": {
+  "away": "ATL",
+  "home": "CLE",
+  "order": 3,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-04": {
+  "away": "TEN",
+  "home": "DET",
+  "order": 4,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-05": {
+  "away": "CHI",
+  "home": "MIA",
+  "order": 5,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-06": {
+  "away": "DEN",
+  "home": "NYJ",
+  "order": 6,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-07": {
+  "away": "IND",
+  "home": "PHI",
+  "order": 7,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-08": {
+  "away": "HOU",
+  "home": "WAS",
+  "order": 8,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-09": {
+  "away": "NO",
+  "home": "CAR",
+  "order": 9,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-10": {
+  "away": "TB",
+  "home": "BAL",
+  "order": 10,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-11": {
+  "away": "LAC",
+  "home": "LV",
+  "order": 11,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-12": {
+  "away": "LAR",
+  "home": "SF",
+  "order": 12,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-13": {
+  "away": "NYG",
+  "home": "SEA",
+  "order": 13,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w14-14": {
+  "away": "BUF",
+  "home": "GB",
+  "order": 14,
+  "owner": "b",
+  "pick": null,
+  "week": 14,
+  "winner": "away"
+ },
+ "w14-15": {
+  "away": "PIT",
+  "home": "JAX",
+  "order": 15,
+  "owner": "a",
+  "pick": null,
+  "week": 14,
+  "winner": "home"
+ },
+ "w15-01": {
+  "away": "SF",
+  "home": "LAC",
+  "order": 1,
+  "owner": "a",
+  "pick": "away",
+  "week": 15,
+  "winner": "away"
+ },
+ "w15-02": {
+  "away": "SEA",
+  "home": "PHI",
+  "order": 2,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-03": {
+  "away": "CHI",
+  "home": "BUF",
+  "order": 3,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-04": {
+  "away": "CIN",
+  "home": "CAR",
+  "order": 4,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-05": {
+  "away": "MIA",
+  "home": "GB",
+  "order": 5,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-06": {
+  "away": "JAX",
+  "home": "HOU",
+  "order": 6,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-07": {
+  "away": "CLE",
+  "home": "NYG",
+  "order": 7,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-08": {
+  "away": "IND",
+  "home": "TEN",
+  "order": 8,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-09": {
+  "away": "BAL",
+  "home": "PIT",
+  "order": 9,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-10": {
+  "away": "NO",
+  "home": "TB",
+  "order": 10,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-11": {
+  "away": "ATL",
+  "home": "WAS",
+  "order": 11,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-12": {
+  "away": "NYJ",
+  "home": "ARI",
+  "order": 12,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-13": {
+  "away": "DEN",
+  "home": "LV",
+  "order": 13,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-14": {
+  "away": "DAL",
+  "home": "LAR",
+  "order": 14,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-15": {
+  "away": "DET",
+  "home": "MIN",
+  "order": 15,
+  "owner": "a",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w15-16": {
+  "away": "NE",
+  "home": "KC",
+  "order": 16,
+  "owner": "b",
+  "pick": null,
+  "week": 15,
+  "winner": null
+ },
+ "w16-01": {
+  "away": "HOU",
+  "home": "PHI",
+  "order": 1,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-02": {
+  "away": "GB",
+  "home": "CHI",
+  "order": 2,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-03": {
+  "away": "BUF",
+  "home": "DEN",
+  "order": 3,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-04": {
+  "away": "LAR",
+  "home": "SEA",
+  "order": 4,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-05": {
+  "away": "CIN",
+  "home": "IND",
+  "order": 5,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-06": {
+  "away": "WAS",
+  "home": "MIN",
+  "order": 6,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-07": {
+  "away": "TB",
+  "home": "ATL",
+  "order": 7,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-08": {
+  "away": "LAC",
+  "home": "MIA",
+  "order": 8,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-09": {
+  "away": "ARI",
+  "home": "NO",
+  "order": 9,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-10": {
+  "away": "NE",
+  "home": "NYJ",
+  "order": 10,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-11": {
+  "away": "CAR",
+  "home": "PIT",
+  "order": 11,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-12": {
+  "away": "CLE",
+  "home": "BAL",
+  "order": 12,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-13": {
+  "away": "TEN",
+  "home": "LV",
+  "order": 13,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-14": {
+  "away": "SF",
+  "home": "KC",
+  "order": 14,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-15": {
+  "away": "JAX",
+  "home": "DAL",
+  "order": 15,
+  "owner": "a",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w16-16": {
+  "away": "NYG",
+  "home": "DET",
+  "order": 16,
+  "owner": "b",
+  "pick": null,
+  "week": 16,
+  "winner": null
+ },
+ "w17-01": {
+  "away": "BAL",
+  "home": "CIN",
+  "order": 1,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-02": {
+  "away": "NO",
+  "home": "ATL",
+  "order": 2,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-03": {
+  "away": "IND",
+  "home": "CLE",
+  "order": 3,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-04": {
+  "away": "NYG",
+  "home": "DAL",
+  "order": 4,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-05": {
+  "away": "PIT",
+  "home": "TEN",
+  "order": 5,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-06": {
+  "away": "BUF",
+  "home": "MIA",
+  "order": 6,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-07": {
+  "away": "MIN",
+  "home": "NYJ",
+  "order": 7,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-08": {
+  "away": "SEA",
+  "home": "CAR",
+  "order": 8,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-09": {
+  "away": "LV",
+  "home": "ARI",
+  "order": 9,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-10": {
+  "away": "DET",
+  "home": "CHI",
+  "order": 10,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-11": {
+  "away": "PHI",
+  "home": "SF",
+  "order": 11,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-12": {
+  "away": "HOU",
+  "home": "GB",
+  "order": 12,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-13": {
+  "away": "DEN",
+  "home": "NE",
+  "order": 13,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-14": {
+  "away": "KC",
+  "home": "LAC",
+  "order": 14,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-15": {
+  "away": "LAR",
+  "home": "TB",
+  "order": 15,
+  "owner": "a",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w17-16": {
+  "away": "WAS",
+  "home": "JAX",
+  "order": 16,
+  "owner": "b",
+  "pick": null,
+  "week": 17,
+  "winner": null
+ },
+ "w18-01": {
+  "away": "NYJ",
+  "home": "BUF",
+  "order": 1,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-02": {
+  "away": "CLE",
+  "home": "CIN",
+  "order": 2,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-03": {
+  "away": "LAC",
+  "home": "DEN",
+  "order": 3,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-04": {
+  "away": "DET",
+  "home": "GB",
+  "order": 4,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-05": {
+  "away": "JAX",
+  "home": "IND",
+  "order": 5,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-06": {
+  "away": "LV",
+  "home": "KC",
+  "order": 6,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-07": {
+  "away": "SEA",
+  "home": "LAR",
+  "order": 7,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-08": {
+  "away": "CHI",
+  "home": "MIN",
+  "order": 8,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-09": {
+  "away": "MIA",
+  "home": "NE",
+  "order": 9,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-10": {
+  "away": "TB",
+  "home": "NO",
+  "order": 10,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-11": {
+  "away": "PHI",
+  "home": "NYG",
+  "order": 11,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-12": {
+  "away": "SF",
+  "home": "ARI",
+  "order": 12,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-13": {
+  "away": "DAL",
+  "home": "WAS",
+  "order": 13,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-14": {
+  "away": "ATL",
+  "home": "CAR",
+  "order": 14,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-15": {
+  "away": "PIT",
+  "home": "BAL",
+  "order": 15,
+  "owner": "a",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ },
+ "w18-16": {
+  "away": "TEN",
+  "home": "HOU",
+  "order": 16,
+  "owner": "b",
+  "pick": null,
+  "week": 18,
+  "winner": null
+ }
+}
