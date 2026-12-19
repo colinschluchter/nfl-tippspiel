@@ -2274,7 +2274,7 @@
   "home": "SEA",
   "order": 4,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 16,
   "winner": null,
   "kick": "2026-12-26T01:15Z"
