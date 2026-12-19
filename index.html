@@ -391,9 +391,62 @@ async function refresh(){
   try{
     const r = await fetchRemote(true);
     if(saving || pending.length || (base && r.sha===base.sha)) return;
-    base = r; games = copy(r.games); render();
+    base = r; games = copy(r.games); autoOps.forEach(op=>applyOp(games, op)); render();
   }catch(e){}
 }
+
+/* ---------- Resultate und Anstosszeiten automatisch von ESPN ---------- */
+const ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard";
+const ESPN_CODE = {WSH:"WAS"};
+let autoOps = [], syncing = false; const nextCheck = {};
+function espnUrl(w){
+  const post = {19:1, 20:2, 21:3, 22:5}[w];
+  return ESPN+"?dates=2026&seasontype="+(post ? 3 : 2)+"&week="+(post || w);
+}
+async function syncResults(){
+  if(syncing || mode==="loading") return;
+  syncing = true;
+  try{
+    const now = Date.now(), weeks = {};
+    for(const g of Object.values(games)){
+      if(g.winner || !g.away || !g.home) continue;
+      const t = g.kick ? Date.parse(g.kick) : NaN;
+      // laufende oder beendete Spiele alle 5 Minuten, Spiele ohne Zeit oder in der Zukunft stündlich
+      const due = !isNaN(t) && now > t + 2*3600e3 ? 5*60e3 : 3600e3;
+      weeks[g.week] = Math.min(weeks[g.week] || Infinity, due);
+    }
+    const ops = [];
+    for(const w of Object.keys(weeks)){
+      if(now < (nextCheck[w] || 0)) continue;
+      nextCheck[w] = now + weeks[w];
+      let j; try{ const r = await fetch(espnUrl(Number(w))); if(!r.ok) continue; j = await r.json(); }catch(e){ continue; }
+      for(const ev of (j.events || [])){
+        const c = ev.competitions && ev.competitions[0]; if(!c) continue;
+        const side = {}; (c.competitors || []).forEach(x=>{ side[x.homeAway] = x; });
+        if(!side.home || !side.away) continue;
+        const code = x => ESPN_CODE[x.team.abbreviation] || x.team.abbreviation;
+        const id = Object.keys(games).find(k=>{ const g = games[k]; return Number(g.week)===Number(w) && g.away===code(side.away) && g.home===code(side.home); });
+        if(!id) continue;
+        const g = games[id], f = {};
+        const kt = Date.parse(ev.date);
+        if(c.timeValid !== false && !isNaN(kt) && kt !== Date.parse(g.kick || "")) f.kick = new Date(kt).toISOString();
+        if(!g.winner && c.status && c.status.type && c.status.type.completed){
+          if(side.home.winner) f.winner = "home";
+          else if(side.away.winner) f.winner = "away";
+          else if(Number(side.home.score) === Number(side.away.score)) f.winner = "tie";
+        }
+        if(Object.keys(f).length) ops.push({t:"patch", id, f});
+      }
+    }
+    if(ops.length){
+      ops.forEach(op=>applyOp(games, op)); render();
+      if(API && token()){ pending.push(...ops); scheduleSave(); }
+      else autoOps.push(...ops);
+    }
+  }finally{ syncing = false; }
+}
+setInterval(()=>{ if(!document.hidden) syncResults(); }, 60000);
+document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) syncResults(); });
 function openKey(){ $("key-form").hidden = false; $("key-input").focus(); }
 async function connect(){
   if(!API){
@@ -429,6 +482,7 @@ function loaded(definitive){
     if(definitive) weekPinned = true;
   }
   render();
+  if(definitive) syncResults();
 }
 
 /* ---------- Anzeige ---------- */
