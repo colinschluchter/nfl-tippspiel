@@ -2094,7 +2094,7 @@
   "home": "PHI",
   "order": 2,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 15,
   "winner": null,
   "kick": "2026-12-19T22:00Z"
@@ -2114,7 +2114,7 @@
   "home": "CAR",
   "order": 4,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T18:00Z"
@@ -2134,7 +2134,7 @@
   "home": "HOU",
   "order": 6,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T18:00Z"
@@ -2154,7 +2154,7 @@
   "home": "TEN",
   "order": 8,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T18:00Z"
@@ -2174,7 +2174,7 @@
   "home": "TB",
   "order": 10,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T18:00Z"
@@ -2194,7 +2194,7 @@
   "home": "ARI",
   "order": 12,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T21:05Z"
@@ -2214,7 +2214,7 @@
   "home": "LAR",
   "order": 14,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T21:25Z"
@@ -2234,7 +2234,7 @@
   "home": "KC",
   "order": 16,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 15,
   "winner": null,
   "kick": "2026-12-22T01:15Z"
