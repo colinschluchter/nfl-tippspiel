@@ -99,6 +99,8 @@ h2{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.03e
 .row{display:flex;gap:8px;align-items:stretch}
 .pick{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;background:none;border:2px solid var(--line);border-radius:8px;padding:7px 10px}
 .pick[aria-pressed="true"]{border-color:var(--pc);box-shadow:inset 0 0 0 1px var(--pc)}
+.pick.locked{cursor:not-allowed}
+.pick.locked[aria-pressed="false"]{opacity:.55}
 .chip{flex:none;width:46px;text-align:center;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.03em;padding:3px 0;border-radius:5px;border:1px solid rgba(128,128,128,.45)}
 .tname{font-weight:600;overflow-wrap:anywhere}
 .at{color:var(--muted);font-weight:400;font-size:13px}
@@ -491,13 +493,21 @@ function kickLabel(g){
   const p = {}; kickFmt.formatToParts(d).forEach(x=>{ p[x.type] = x.value; });
   return p.weekday.replace(".", "")+" "+p.day+"."+p.month+". · "+p.hour+":"+p.minute+" Uhr";
 }
+// Tipp ist fix, sobald das Spiel begonnen hat (oder ein Resultat eingetragen ist)
+function locked(g){
+  if(g.winner) return true;
+  const t = g.kick ? Date.parse(g.kick) : NaN;
+  return !isNaN(t) && Date.now() >= t;
+}
 function gameCard(g, p){
   const st = stateOf(g);
+  const lock = locked(g);
   const row = side=>{
     const t = teamOf(g[side]);
     return el("div", {class:"row"},
-      el("button", {class:"pick", "aria-pressed": String(g.pick===side), title:"Tipp auf "+t.nick,
-          onclick:()=>patch(g.id, {pick: g.pick===side ? null : side})},
+      el("button", {class:"pick"+(lock ? " locked" : ""), "aria-pressed": String(g.pick===side), "aria-disabled": String(lock),
+          title: lock ? "Spiel hat begonnen, Tipp ist fix" : "Tipp auf "+t.nick,
+          onclick:()=>{ if(locked(g)){ render(); return; } patch(g.id, {pick: g.pick===side ? null : side}); }},
         el("span", {class:"chip", style:"background:"+t.bg+";color:"+t.fg, text:t.code}),
         el("span", {class:"tname"}, t.nick, side==="home" && g.away && g.home ? el("span", {class:"at", text:"  Heim"}) : null),
         g.pick===side ? el("span", {class:"tag", text:"Tipp"}) : null),
@@ -511,12 +521,12 @@ function gameCard(g, p){
     const other = PLAYERS.find(x=>x.id!==p.id);
     foot.append(el("span", {class:"sp"}),
       el("button", {class:"ghost", "aria-pressed":String(g.winner==="tie"), text:"Unentschieden", onclick:()=>patch(g.id, {winner: g.winner==="tie" ? null : "tie"})}),
-      el("button", {class:"ghost", text:"Zu "+other.name, onclick:()=>patch(g.id, {owner: other.id})}),
+      lock ? null : el("button", {class:"ghost", text:"Zu "+other.name, onclick:()=>patch(g.id, {owner: other.id})}),
       el("button", {class:"ghost danger", text: confirmId===g.id ? "Wirklich löschen?" : "Löschen",
         onclick:()=>{ if(confirmId===g.id){ confirmId=null; removeGame(g.id); } else { confirmId=g.id; render(); } }}));
   }
   return el("article", {class:"game", "data-s":st},
-    el("div", {class:"ghead"}, el("span", {class:"when", text:kickLabel(g)}), el("span", {text:"Resultat"})),
+    el("div", {class:"ghead"}, el("span", {class:"when", text:kickLabel(g)+(lock ? " · Tipp fix" : "")}), el("span", {text:"Resultat"})),
     row("away"), row("home"), foot);
 }
 
