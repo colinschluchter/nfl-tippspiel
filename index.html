@@ -139,11 +139,22 @@ tfoot td{font-weight:600;border-bottom:0;border-top:2px solid var(--ink)}
 .pos{color:var(--good);font-weight:600}.neg{color:var(--bad);font-weight:600}
 .rules{font-size:14px;color:var(--muted);max-width:65ch}
 
+.who{display:none}
 @media (max-width:720px){
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
+  .who button{display:flex;justify-content:space-between;align-items:baseline;gap:8px;background:var(--surface);border:2px solid var(--line);border-bottom:4px solid var(--pc);border-radius:8px;padding:8px 12px;font-family:var(--display);font-weight:700;font-size:21px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+  .who button span{color:var(--pc)}
+  .who button[aria-pressed="true"]{border-color:var(--pc);color:var(--ink)}
+  .cols[data-who="a"] .col[data-p="b"],.cols[data-who="b"] .col[data-p="a"]{display:none}
+  .colhead{display:none}
+  .settle > div{padding:8px 10px}
+  .settle .v{font-size:22px}
+  .settle .sub{display:none}
+  .settle .k{font-size:11px}
+  .weekhead h2{font-size:26px}
   .cols{grid-template-columns:1fr}
   .tiles{grid-template-columns:1fr}
   h1{font-size:36px}.pot-value{font-size:32px}
-  .settle{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -191,6 +202,7 @@ tfoot td{font-weight:600;border-bottom:0;border-top:2px solid var(--ink)}
         <label>Wer tippt<select id="add-owner"></select></label>
         <button class="solid" type="submit">Spiel hinzufügen</button>
       </form>
+      <div class="who" id="who" role="group" aria-label="Person wählen"></div>
       <div class="cols" id="cols"></div>
     </div>
   </section>
@@ -236,6 +248,7 @@ const weekShort = w => w<=18 ? String(w) : ["WC","DIV","CONF","SB"][w-19];
 /* ---------- Zustand ---------- */
 let games = {};            // id -> {week, order, away, home, owner, pick, winner}
 let mode = "loading";      // "db" | "local"
+let who = "a"; try{ if(localStorage.getItem("nfl-tippspiel-who")==="b") who = "b"; }catch(e){}
 let week = guessWeek(), weekPinned = false, edit = false, confirmId = null;
 
 function guessWeek(){
@@ -456,6 +469,9 @@ function renderWeek(s){
       el("div", {class:"sub", text: !s.count ? "Noch keine Spiele erfasst" : openN ? openN+(openN===1?" Spiel":" Spiele")+" noch offen" : "Alle Spiele gewertet"}))
   );
 
+  $("cols").setAttribute("data-who", who);
+  $("who").replaceChildren(...PLAYERS.map(p=>el("button", {class:"p"+p.id, type:"button", "aria-pressed":String(who===p.id),
+    onclick:()=>{ who = p.id; try{ localStorage.setItem("nfl-tippspiel-who", who); }catch(e){} render(); }}, p.name, el("span", {class:"num", text:signed(s[p.id].pts)}))));
   const list = byWeek(week);
   $("cols").replaceChildren(...PLAYERS.map(p=>{
     const mine = list.filter(g=>g.owner===p.id);
