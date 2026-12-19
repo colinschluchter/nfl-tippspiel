@@ -2354,7 +2354,7 @@
   "home": "BAL",
   "order": 12,
   "owner": "b",
-  "pick": "home",
+  "pick": "away",
   "week": 16,
   "winner": null,
   "kick": "2026-12-27T18:00Z"
@@ -2374,7 +2374,7 @@
   "home": "KC",
   "order": 14,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 16,
   "winner": null,
   "kick": "2026-12-27T21:25Z"
