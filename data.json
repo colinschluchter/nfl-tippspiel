@@ -2144,7 +2144,7 @@
   "home": "NYG",
   "order": 7,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T18:00Z"
