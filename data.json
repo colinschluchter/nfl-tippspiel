@@ -2104,7 +2104,7 @@
   "home": "BUF",
   "order": 3,
   "owner": "a",
-  "pick": "away",
+  "pick": null,
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T01:20Z"
