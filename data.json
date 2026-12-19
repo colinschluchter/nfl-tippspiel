@@ -2184,7 +2184,7 @@
   "home": "WAS",
   "order": 11,
   "owner": "a",
-  "pick": null,
+  "pick": "home",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T18:00Z"
