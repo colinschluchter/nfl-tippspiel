@@ -2254,7 +2254,7 @@
   "home": "CHI",
   "order": 2,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 16,
   "winner": null,
   "kick": "2026-12-25T18:00Z"
