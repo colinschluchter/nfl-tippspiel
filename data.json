@@ -2116,7 +2116,7 @@
   "owner": "b",
   "pick": "away",
   "week": 15,
-  "winner": null,
+  "winner": "home",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-05": {
@@ -2126,7 +2126,7 @@
   "owner": "a",
   "pick": "home",
   "week": 15,
-  "winner": null,
+  "winner": "home",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-06": {
@@ -2136,7 +2136,7 @@
   "owner": "b",
   "pick": "away",
   "week": 15,
-  "winner": null,
+  "winner": "away",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-07": {
@@ -2146,7 +2146,7 @@
   "owner": "a",
   "pick": "away",
   "week": 15,
-  "winner": null,
+  "winner": "home",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-08": {
@@ -2156,7 +2156,7 @@
   "owner": "b",
   "pick": "home",
   "week": 15,
-  "winner": null,
+  "winner": "home",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-09": {
@@ -2176,7 +2176,7 @@
   "owner": "b",
   "pick": "home",
   "week": 15,
-  "winner": null,
+  "winner": "away",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-11": {
@@ -2186,7 +2186,7 @@
   "owner": "a",
   "pick": "home",
   "week": 15,
-  "winner": null,
+  "winner": "away",
   "kick": "2026-12-20T18:00Z"
  },
  "w15-12": {
