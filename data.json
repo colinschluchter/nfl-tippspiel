@@ -2204,7 +2204,7 @@
   "home": "LV",
   "order": 13,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 15,
   "winner": null,
   "kick": "2026-12-20T21:25Z"
