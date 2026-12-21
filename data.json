@@ -2196,7 +2196,7 @@
   "owner": "b",
   "pick": "away",
   "week": 15,
-  "winner": null,
+  "winner": "away",
   "kick": "2026-12-20T21:05Z"
  },
  "w15-13": {
@@ -2206,7 +2206,7 @@
   "owner": "a",
   "pick": "away",
   "week": 15,
-  "winner": null,
+  "winner": "away",
   "kick": "2026-12-20T21:25Z"
  },
  "w15-14": {
@@ -2216,7 +2216,7 @@
   "owner": "b",
   "pick": "home",
   "week": 15,
-  "winner": null,
+  "winner": "home",
   "kick": "2026-12-20T21:25Z"
  },
  "w15-15": {
@@ -2226,7 +2226,7 @@
   "owner": "a",
   "pick": "away",
   "week": 15,
-  "winner": null,
+  "winner": "away",
   "kick": "2026-12-21T01:20Z"
  },
  "w15-16": {
