@@ -2507,7 +2507,7 @@
   "pick": null,
   "week": 17,
   "winner": null,
-  "kick": "2027-01-04T01:20Z"
+  "kick": "2027-01-03T21:25:00.000Z"
  },
  "w17-12": {
   "away": "HOU",
@@ -2526,7 +2526,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-04T01:20:00.000Z"
  },
  "w17-14": {
   "away": "KC",
@@ -2535,7 +2536,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T01:00:00.000Z"
  },
  "w17-15": {
   "away": "LAR",
@@ -2544,7 +2546,8 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-03T18:00:00.000Z"
  },
  "w17-16": {
   "away": "WAS",
@@ -2553,7 +2556,8 @@
   "owner": "b",
   "pick": null,
   "week": 17,
-  "winner": null
+  "winner": null,
+  "kick": "2027-01-02T21:30:00.000Z"
  },
  "w18-01": {
   "away": "NYJ",
