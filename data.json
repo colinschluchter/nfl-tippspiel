@@ -2284,7 +2284,7 @@
   "home": "IND",
   "order": 5,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 16,
   "winner": null,
   "kick": "2026-12-26T21:30Z"
