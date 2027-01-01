@@ -2434,7 +2434,7 @@
   "home": "DAL",
   "order": 4,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00Z"
@@ -2454,7 +2454,7 @@
   "home": "MIA",
   "order": 6,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00Z"
