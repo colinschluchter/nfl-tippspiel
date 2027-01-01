@@ -2534,7 +2534,7 @@
   "home": "LAC",
   "order": 14,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T01:00:00.000Z"
@@ -2554,7 +2554,7 @@
   "home": "JAX",
   "order": 16,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 17,
   "winner": null,
   "kick": "2027-01-02T21:30:00.000Z"
