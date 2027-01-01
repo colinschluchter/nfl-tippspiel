@@ -2414,7 +2414,7 @@
   "home": "ATL",
   "order": 2,
   "owner": "b",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00Z"
