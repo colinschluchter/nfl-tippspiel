@@ -2494,7 +2494,7 @@
   "home": "CHI",
   "order": 10,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T21:25Z"
@@ -2514,7 +2514,7 @@
   "home": "GB",
   "order": 12,
   "owner": "b",
-  "pick": null,
+  "pick": "home",
   "week": 17,
   "winner": null,
   "kick": "2027-01-05T01:15Z"
