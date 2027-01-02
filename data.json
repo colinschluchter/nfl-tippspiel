@@ -2524,7 +2524,7 @@
   "home": "NE",
   "order": 13,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-04T01:20:00.000Z"
@@ -2544,7 +2544,7 @@
   "home": "TB",
   "order": 15,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00:00.000Z"
