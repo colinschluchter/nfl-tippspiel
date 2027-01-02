@@ -2484,7 +2484,7 @@
   "home": "ARI",
   "order": 9,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T21:05Z"
@@ -2504,7 +2504,7 @@
   "home": "SF",
   "order": 11,
   "owner": "a",
-  "pick": null,
+  "pick": "home",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T21:25:00.000Z"
