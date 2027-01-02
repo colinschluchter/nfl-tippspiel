@@ -2424,7 +2424,7 @@
   "home": "CLE",
   "order": 3,
   "owner": "a",
-  "pick": null,
+  "pick": "home",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00Z"
