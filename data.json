@@ -2444,7 +2444,7 @@
   "home": "TEN",
   "order": 5,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00Z"
@@ -2466,7 +2466,7 @@
   "owner": "a",
   "pick": null,
   "week": 17,
-  "winner": "home",
+  "winner": null,
   "kick": "2027-01-03T18:00Z"
  },
  "w17-08": {
