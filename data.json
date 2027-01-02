@@ -2464,7 +2464,7 @@
   "home": "NYJ",
   "order": 7,
   "owner": "a",
-  "pick": null,
+  "pick": "away",
   "week": 17,
   "winner": null,
   "kick": "2027-01-03T18:00Z"
